@@ -36,7 +36,7 @@ To use it, switch the blend mode from `Standard Blend` to `Inertialization`.
 
 Then add an `Inertialization` node after everything utilizing inertialization.
 
-<img width="475" height="161" alt="image" src="https://github.com/user-attachments/assets/d3a33f84-c6a2-4822-b7c6-065c181ac1a1" />
+<img width="691" height="155" alt="image" src="https://github.com/user-attachments/assets/d9e208f8-56d5-483b-871a-d638107762e0" />
 
 That's it.
 
