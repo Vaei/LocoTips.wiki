@@ -6,6 +6,9 @@
 * [Choosing your Ugliness](https://github.com/Vaei/LocoTips/wiki/Choosing-your-Ugliness)
 * [Anim Layers are Insufficient](https://github.com/Vaei/LocoTips/wiki/Anim-Layers-are-Insufficient)
 
+# Required Reading
+* [Inertialization](https://github.com/Vaei/LocoTips/wiki/Inertialization)
+
 # Common Problems
 * [Common Solutions](https://github.com/Vaei/LocoTips/wiki/Common-Solutions)
 
