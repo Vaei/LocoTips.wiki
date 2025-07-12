@@ -1,12 +1,12 @@
-## General Knowledge
+# General Knowledge
 * [The Right Way](https://github.com/Vaei/LocoTips/wiki/The-Right-Way)
 * [How Things Work](https://github.com/Vaei/LocoTips/wiki/How-Things-Work)
 
-## Foundation
+# Foundation
 * [Choosing your Ugliness](https://github.com/Vaei/LocoTips/wiki/Choosing-your-Ugliness)
 * [Anim Layers are Insufficient](https://github.com/Vaei/LocoTips/wiki/Anim-Layers-are-Insufficient)
 
-## Common Problems
+# Common Problems
 * [Common Solutions](https://github.com/Vaei/LocoTips/wiki/Common-Solutions)
 
 # Control Rig
