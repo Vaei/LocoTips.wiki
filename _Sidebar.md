@@ -1,17 +1,17 @@
 # General Knowledge
-* [The Right Way](https://github.com/Vaei/LocoTips/wiki/The-Right-Way)
-* [How Things Work](https://github.com/Vaei/LocoTips/wiki/How-Things-Work-TODO)
+* [~~The Right Way~~](https://github.com/Vaei/LocoTips/wiki/The-Right-Way)
+* [~~How Things Work~~](https://github.com/Vaei/LocoTips/wiki/How-Things-Work-TODO)
 
 # Foundation
-* [Choosing your Ugliness](https://github.com/Vaei/LocoTips/wiki/Choosing-your-Ugliness)
-* [Anim Layers are Insufficient](https://github.com/Vaei/LocoTips/wiki/Anim-Layers-are-Insufficient)
+* [~~Choosing your Ugliness~~](https://github.com/Vaei/LocoTips/wiki/Choosing-your-Ugliness)
+* [~~Anim Layers are Insufficient~~](https://github.com/Vaei/LocoTips/wiki/Anim-Layers-are-Insufficient)
 
 # Required Reading
-* [Inertialization](https://github.com/Vaei/LocoTips/wiki/Inertialization)
-* [Stop Using Control Rig](https://github.com/Vaei/LocoTips/wiki/Stop-Using-Control-Rig)
+* [**Inertialization**](https://github.com/Vaei/LocoTips/wiki/Inertialization)
+* [~~Stop Using Control Rig~~](https://github.com/Vaei/LocoTips/wiki/Stop-Using-Control-Rig)
 
 # Common Problems
-* [Common Solutions](https://github.com/Vaei/LocoTips/wiki/Common-Solutions)
+* [~~Common Solutions~~](https://github.com/Vaei/LocoTips/wiki/Common-Solutions)
 
 # Movement Systems
-* [Sweep for Ledge](https://github.com/Vaei/LocoTips/wiki/Sweep-for-Ledge)
+* [**Sweep for Ledge**](https://github.com/Vaei/LocoTips/wiki/Sweep-for-Ledge)
