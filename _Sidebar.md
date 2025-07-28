@@ -8,9 +8,10 @@
 
 # Required Reading
 * [Inertialization](https://github.com/Vaei/LocoTips/wiki/Inertialization)
+* [Stop Using Control Rig](https://github.com/Vaei/LocoTips/wiki/Stop-Using-Control-Rig)
 
 # Common Problems
 * [Common Solutions](https://github.com/Vaei/LocoTips/wiki/Common-Solutions)
 
-# Control Rig
-* [Stop Using Control Rig](https://github.com/Vaei/LocoTips/wiki/Stop-Using-Control-Rig)
+# Movement Systems
+* [Sweep for Ledge](https://github.com/Vaei/LocoTips/wiki/Sweep-for-Ledge)
