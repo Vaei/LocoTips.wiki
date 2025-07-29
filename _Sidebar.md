@@ -7,16 +7,15 @@
 * [~~Stop Using Anim Layers~~](https://github.com/Vaei/LocoTips/wiki/Anim-Layers-are-Insufficient)
 * [~~Tooling~~](https://github.com/Vaei/LocoTips/wiki/Tooling)
 
+# Required Reading
+* [**Inertialization**](https://github.com/Vaei/LocoTips/wiki/Inertialization)
+
 # Terrible Practices
 * [Anim Layers](https://github.com/Vaei/LocoTips/wiki/Stop-Abusing-Anim-Layers)
 * [Control Rig](https://github.com/Vaei/LocoTips/wiki/Replacing-Control-Rig)
 
 # Great Practices
 * [Data Layers](https://github.com/Vaei/LocoTips/wiki/Data-Layers-Not-Anim-Layers)
-
-# Required Reading
-* [**Inertialization**](https://github.com/Vaei/LocoTips/wiki/Inertialization)
-* [~~Stop Using Control Rig~~](https://github.com/Vaei/LocoTips/wiki/Stop-Using-Control-Rig)
 
 # Common Problems
 * [~~Common Solutions~~](https://github.com/Vaei/LocoTips/wiki/Common-Solutions)
