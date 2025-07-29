@@ -4,7 +4,12 @@
 
 # Foundation
 * [~~Choosing your Ugliness~~](https://github.com/Vaei/LocoTips/wiki/Choosing-your-Ugliness)
-* [~~Anim Layers are Insufficient~~](https://github.com/Vaei/LocoTips/wiki/Anim-Layers-are-Insufficient)
+* [~~Stop Using Anim Layers~~](https://github.com/Vaei/LocoTips/wiki/Anim-Layers-are-Insufficient)
+* [~~Tooling~~](https://github.com/Vaei/LocoTips/wiki/Tooling)
+
+# Terrible Practices
+* [Stop Abusing Anim Layers](https://github.com/Vaei/LocoTips/wiki/Stop-Abusing-Anim-Layers)
+* [Replacing Control Rig](https://github.com/Vaei/LocoTips/wiki/Replacing-Control-Rig)
 
 # Required Reading
 * [**Inertialization**](https://github.com/Vaei/LocoTips/wiki/Inertialization)
