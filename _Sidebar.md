@@ -14,5 +14,5 @@
 * [~~Common Solutions~~](https://github.com/Vaei/LocoTips/wiki/Common-Solutions)
 
 # Movement Systems
-* [**Sweep for Wall**](https://github.com/Vaei/LocoTips/wiki/Sweep-for-Wall)
-* [**Sweep for Ledge**](https://github.com/Vaei/LocoTips/wiki/Sweep-for-Ledge)
+* [**Sweep For Wall**](https://github.com/Vaei/LocoTips/wiki/Sweep-For-Wall)
+* [**Sweep For Ledge**](https://github.com/Vaei/LocoTips/wiki/Sweep-For-Ledge)
