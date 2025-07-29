@@ -8,8 +8,11 @@
 * [~~Tooling~~](https://github.com/Vaei/LocoTips/wiki/Tooling)
 
 # Terrible Practices
-* [Stop Abusing Anim Layers](https://github.com/Vaei/LocoTips/wiki/Stop-Abusing-Anim-Layers)
-* [Replacing Control Rig](https://github.com/Vaei/LocoTips/wiki/Replacing-Control-Rig)
+* [Anim Layers](https://github.com/Vaei/LocoTips/wiki/Stop-Abusing-Anim-Layers)
+* [Control Rig](https://github.com/Vaei/LocoTips/wiki/Replacing-Control-Rig)
+
+# Great Practices
+* [Data Layers](https://github.com/Vaei/LocoTips/wiki/Data-Layers-Not-Anim-Layers)
 
 # Required Reading
 * [**Inertialization**](https://github.com/Vaei/LocoTips/wiki/Inertialization)
