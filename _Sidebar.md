@@ -13,6 +13,7 @@
 # Terrible Practices
 * [Anim Layers](https://github.com/Vaei/LocoTips/wiki/Stop-Abusing-Anim-Layers)
 * [Control Rig](https://github.com/Vaei/LocoTips/wiki/Replacing-Control-Rig)
+* [Anim Notifies](https://github.com/Vaei/LocoTips/wiki/Anim-Notifies)
 
 # Great Practices
 * [Data Layers](https://github.com/Vaei/LocoTips/wiki/Data-Layers-Not-Anim-Layers)
