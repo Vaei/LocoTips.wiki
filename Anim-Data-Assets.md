@@ -45,7 +45,9 @@ Data Assets: `GetCurrentDataAsset()`
 
 You only ever access `UDataAsset` as `const UMyDataAsset`, you never write to it. Retrieve the current Data Asset from the game thread then read from it during a worker thread and you will retain thread safety and not crash.
 
-# Main Anim Graph Implementation
+# Implementation
+
+## Main Anim Graph Implementation
 
 Declare the following properties and functions:
 
@@ -126,7 +128,7 @@ void UMyAnimInstance::NativeThreadSafeUpdateAnimation(float DeltaTime)
 }
 ```
 
-# Linked Layer Graph Implementation
+## Linked Layer Graph Implementation
 
 In your `UMyAnimLayer : public UAnimInstance`
 
@@ -143,7 +145,7 @@ UFUNCTION(BlueprintPure, Category=Animation, meta=(BlueprintThreadSafe))
 const UAnimData* GetCurrentAnimData() const;
 ```
 
-Implementation:
+Define these functions:
 
 ```cpp
 bool UMyAnimLayer::HasValidMainAnim() const
@@ -198,6 +200,8 @@ Hide the character, perform initialization (e.g. receive player state, player co
 > You're ready to go. You can now safely access your anim data anywhere, without any need to null check
 > <br>Any continued reading is entirely optional
 
+# Advanced Tooling
+
 ## Custom K2 Node Property Getter
 
 The `GetCurrentAnimData()` is quite clunky:
@@ -243,7 +247,7 @@ PrivateDependencyModuleNames.AddRange(
 );
 ```
 
-## Custom Tooling
+## Editor Utilities
 
 Anim Data Assets can be really fast to setup once you create some custom tooling.
 
