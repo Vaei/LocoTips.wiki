@@ -1,0 +1,28 @@
+# <img align="right" width=128, height=128 src="https://github.com/user-attachments/assets/77a83fb4-95a2-4d39-b04e-d76b14cd37b4">
+
+> [!IMPORTANT]
+> There are bad practices going around when accessing the main anim instance from another anim instance such as an Anim Layer
+> <br>These practices are non-performant and not thread safe
+
+# Don't Do This
+
+```cpp
+UMyAnimInstance* MainAnim = GetOwningComponent()->GetAnimInstance()
+```
+
+<img width="804" height="158" alt="image" src="https://github.com/user-attachments/assets/4b8c4396-e3e7-42e8-98d6-0c3ee6118131" />
+
+# Do This
+
+```cpp
+UAnimInstance* AnimInstance = GetProxyOnAnyThread<FAnimInstanceProxy>().GetSkelMeshComponent()->GetAnimInstance();
+UMyAnimInstance* MyAnimInstance = CastChecked<UMyAnimInstance>(AnimInstance);
+```
+
+<img width="713" height="123" alt="image" src="https://github.com/user-attachments/assets/e8a19bd2-24a9-49eb-acba-2ea64ac779c1" />
+
+> [!NOTE]
+> Property bindings that use the `Property Access` node are fast and thread-safe
+
+> [!WARNING]
+> You may need to null check - I kept it simple and to the point
