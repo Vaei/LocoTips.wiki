@@ -47,6 +47,11 @@ You only ever access `UDataAsset` as `const UMyDataAsset`, you never write to it
 
 # Implementation
 
+> [!CAUTION]
+> These extent to which this can be implemented in Blueprint has not been tested
+> <br>If you have tried this, and either succeeded or gotten stuck:
+> <br>Feel free to `@vaei` on [Unreal Source Discord](https://discord.com/invite/unrealsource) in the `#ue5-general` channel
+
 ## Main Anim Graph Implementation
 
 Declare the following properties and functions:
