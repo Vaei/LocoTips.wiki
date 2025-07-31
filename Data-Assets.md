@@ -42,7 +42,7 @@ Data Assets: `GetCurrentDataAsset()`
 
 You only ever access `UDataAsset` as `const UMyDataAsset`, you never write to it. Retrieve the current Data Asset from the game thread then read from it during a worker thread and you will retain thread safety and not crash.
 
-# Anim Graph Implementation
+# Main Anim Graph Implementation
 
 Declare the following properties and functions:
 
@@ -117,3 +117,6 @@ void UMyAnimInstance::NativeThreadSafeUpdateAnimation(float DeltaTime)
     PrevAnimData = CurrentAnimData;
 }
 ```
+
+# Linked Layer Graph Implementation
+
