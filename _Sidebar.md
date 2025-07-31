@@ -19,10 +19,10 @@
 * [~~Data Layers~~](https://github.com/Vaei/LocoTips/wiki/Data-Layers)
 * [~~Animation States~~](https://github.com/Vaei/LocoTips/wiki/Animation-States)
 * [~~Animation Templates~~](https://github.com/Vaei/LocoTips/wiki/Animation-Templates)
+* [~~Tooling~~](https://github.com/Vaei/LocoTips/wiki/Tooling)
 
 # Building Your System
 * [~~Building Your System~~](https://github.com/Vaei/LocoTips/wiki/Building-Your-System)
-* [~~Tooling~~](https://github.com/Vaei/LocoTips/wiki/Tooling)
 
 # Common Problems
 * [~~Common Solutions~~](https://github.com/Vaei/LocoTips/wiki/Common-Solutions)
