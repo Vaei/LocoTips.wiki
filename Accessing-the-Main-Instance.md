@@ -25,4 +25,4 @@ UMyAnimInstance* MyAnimInstance = CastChecked<UMyAnimInstance>(AnimInstance);
 > Property bindings that use the `Property Access` node are fast and thread-safe
 
 > [!WARNING]
-> You may need to null check - I kept it simple and to the point
+> You may need to null check - This was kept simple and to the point
