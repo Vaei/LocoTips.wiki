@@ -7,6 +7,7 @@
 
 # Required Reading
 * [**Inertialization**](https://github.com/Vaei/LocoTips/wiki/Inertialization)
+* [**Accessing the Main Instance**](https://github.com/Vaei/LocoTips/wiki/Accessing-the-Main-Instance)
 
 # Terrible Practices
 * [~~Anim Layers~~](https://github.com/Vaei/LocoTips/wiki/Anim-Layers)
