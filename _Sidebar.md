@@ -21,8 +21,8 @@
 * [~~Animation Templates~~](https://github.com/Vaei/LocoTips/wiki/Animation-Templates)
 * [~~Tooling~~](https://github.com/Vaei/LocoTips/wiki/Tooling)
 
-# Building The System
-* [Building The System](https://github.com/Vaei/LocoTips/wiki/Building-The-System)
+# Building Your System
+* [~~Building Your System~~](https://github.com/Vaei/LocoTips/wiki/Building-Your-System)
 
 # Common Problems
 * [~~Common Solutions~~](https://github.com/Vaei/LocoTips/wiki/Common-Solutions)
