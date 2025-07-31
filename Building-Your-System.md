@@ -6,7 +6,7 @@
 > [!IMPORTANT]
 > This page assumes you have read the following:
 > <br>[Anim Layers](https://github.com/Vaei/LocoTips/wiki/Anim-Layers)
-> <br>[Data Layers](https://github.com/Vaei/LocoTips/wiki/Data-Layers)
+> <br>[Data Assets](https://github.com/Vaei/LocoTips/wiki/Data-Assets)
 
 # Property Types
 
@@ -19,7 +19,7 @@ These specify anything the system needs to know about related to how it is used.
 e.g. `DistanceMatchingCurveName`, `IdleStateName`
 
 > [!NOTE]
-> Settings are stored on Data Layers **only**
+> Settings are stored on Data Assets **only**
 
 ## Parameters
 
@@ -28,7 +28,7 @@ These change the behaviour of locomotion system components, and include referenc
 e.g. `IdleAnimationSequence`, `LeanBlendSpace`, `AimOffset` `AimOffsetInterpolationRate`, `MaxSlopeWarpAngle`
 
 > [!NOTE]
-> Parameters are stored on Data Layers **only**
+> Parameters are stored on Data Assets **only**
 
 ## Properties
 
