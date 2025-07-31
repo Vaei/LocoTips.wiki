@@ -4,8 +4,6 @@
 
 # Foundation
 * [~~Choosing your Ugliness~~](https://github.com/Vaei/LocoTips/wiki/Choosing-your-Ugliness)
-* [~~Stop Using Anim Layers~~](https://github.com/Vaei/LocoTips/wiki/Anim-Layers-are-Insufficient)
-* [~~Tooling~~](https://github.com/Vaei/LocoTips/wiki/Tooling)
 
 # Required Reading
 * [**Inertialization**](https://github.com/Vaei/LocoTips/wiki/Inertialization)
