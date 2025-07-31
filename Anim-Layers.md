@@ -19,7 +19,7 @@ _Credit to Cedric 'eXi' Neukirchen for digging into this and sharing his finding
 
 If you are developing on a powerful computer, then you may not have noticed the frame hitch when you switch weapons and therefore layers.
 
-If you swap the layer from an OnRep, the OnRep can trigger before the mesh initializes the graph and the sub graph doesn't setup the counters, but uses the ones from the main mesh.
+If you swap the layer from an OnRep, the OnRep can trigger before the Main Anim Instance initializes the graph and the sub graph doesn't setup the counters, but uses the ones from the Main Anim Instance.
 
 It will init the sub graph but never sync the counters properly, so it revisits every cached pose multiple times until the whole graph is finished.
 
