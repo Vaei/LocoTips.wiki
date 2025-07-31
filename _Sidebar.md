@@ -1,6 +1,7 @@
 # General Knowledge
 * [~~The Right Way~~](https://github.com/Vaei/LocoTips/wiki/The-Right-Way)
 * [~~How Things Work~~](https://github.com/Vaei/LocoTips/wiki/How-Things-Work-TODO)
+* [~~Performance Considerations~~](https://github.com/Vaei/LocoTips/wiki/Performance-Considerations)
 
 # Required Reading
 * [**Inertialization**](https://github.com/Vaei/LocoTips/wiki/Inertialization)
