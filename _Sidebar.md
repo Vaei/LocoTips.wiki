@@ -16,7 +16,7 @@
 * [~~Skeleton-Bound Anim Graphs~~](https://github.com/Vaei/LocoTips/wiki/Skeleton-Bound-Anim-Graphs)
 
 # Great Practices
-* [~~Data Layers~~](https://github.com/Vaei/LocoTips/wiki/Data-Layers-Not-Anim-Layers)
+* [~~Data Layers~~](https://github.com/Vaei/LocoTips/wiki/Data-Layers)
 * [~~Animation States~~](https://github.com/Vaei/LocoTips/wiki/Animation-States)
 * [~~Animation Templates~~](https://github.com/Vaei/LocoTips/wiki/Animation-Templates)
 * [~~Tooling~~](https://github.com/Vaei/LocoTips/wiki/Tooling)
