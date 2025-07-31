@@ -12,8 +12,10 @@
 
 # Terrible Practices
 * [Anim Layers](https://github.com/Vaei/LocoTips/wiki/Stop-Abusing-Anim-Layers)
+* [Runtime Retargeting](https://github.com/Vaei/LocoTips/wiki/Runtime-Retargeting)
 * [Control Rig](https://github.com/Vaei/LocoTips/wiki/Replacing-Control-Rig)
 * [Anim Notifies](https://github.com/Vaei/LocoTips/wiki/Anim-Notifies)
+* [Skeleton-Bound Anim Graphs](https://github.com/Vaei/LocoTips/wiki/Skeleton-Bound-Anim-Graphs)
 
 # Great Practices
 * [Data Layers](https://github.com/Vaei/LocoTips/wiki/Data-Layers-Not-Anim-Layers)
