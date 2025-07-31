@@ -179,6 +179,7 @@ const UAnimData* UMyAnimLayer::GetCurrentAnimData() const
 
 > [!WARNING]
 > `HasValidMainAnim()` exists because it can return `false` in `NativeInitializeAnimation()`
+> <br>During `NativeInitializeAnimation()` you should actually get it from the game thread `GetOwningComponent()->GetAnimInstance()`
 
 # All Done!
 
@@ -186,4 +187,47 @@ const UAnimData* UMyAnimLayer::GetCurrentAnimData() const
 > You're ready to go. You can now safely access your anim data anywhere, without any need to null check
 > <br>Any continued reading is entirely optional
 
-## 
+## Custom K2 Node Property Getter
+
+The `GetCurrentAnimData()` is quite clunky:
+
+<img width="525" height="136" alt="image" src="https://github.com/user-attachments/assets/6b5d5181-1a4f-45c5-ac44-63a0bdc38be0" />
+
+Here is a tiny and tidy node you can add to an `UncookedOnly` module with `PreDefault` `LoadingPhase`.
+
+It looks like this:
+
+<img width="376" height="100" alt="image" src="https://github.com/user-attachments/assets/e48cdbf1-a8e9-40e6-a5d5-9b620fd0246f" />
+
+And you grab it like this:
+
+<img width="426" height="118" alt="image" src="https://github.com/user-attachments/assets/1761b9ce-62b6-4226-8762-e2fb9431047b" />
+
+> [!NOTE]
+> [Get it here - Created in 5.6 and is not likely to be updated](https://gist.github.com/Vaei/d678e9926c0e66252b8b59736a989f21)
+
+This is what my `Build.cs` has, however not all of these may be necessary for the node:
+
+```csharp
+PublicDependencyModuleNames.AddRange(
+    new string[]
+    {
+        "Core",
+        "AnimGraph", 
+        "MyModuleContainingMyAnimInstance",
+        "GameplayTags",
+    }
+);
+
+PrivateDependencyModuleNames.AddRange(
+    new string[]
+    {
+        "CoreUObject",
+        "Engine",
+        "UnrealEd",
+        "AnimationCore",
+        "BlueprintGraph",
+        "AnimGraphRuntime",
+    }
+);
+```
