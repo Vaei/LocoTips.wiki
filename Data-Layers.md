@@ -23,7 +23,7 @@ If you read about [Anim Layers](https://github.com/Vaei/LocoTips/wiki/Anim-Layer
 
 # What is a Data Layer
 
-A Data Layer is literally a derived `UDataAsset`. It has some properties. That's it.
+A Data Layer is a derived `UDataAsset`. It has some properties. That's it.
 
 > [!NOTE]
 > I have titled them "Data Layer" because they are used where many people use an Anim Layer incorrectly
