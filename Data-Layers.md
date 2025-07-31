@@ -6,7 +6,7 @@
 # Data Layers vs Anim Layers
 
 > [!IMPORTANT]
-> You don't want [Anim Layers](https://github.com/Vaei/LocoTips/wiki/Anim-Layers)
+> You probably don't want [Anim Layers](https://github.com/Vaei/LocoTips/wiki/Anim-Layers)
 > <br>You want Data Layers instead
 
 However, this is not always the case. Anim Layers certainly have a place in your locomotion system.
