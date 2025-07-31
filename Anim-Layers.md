@@ -12,19 +12,15 @@
 
 **However, they have since said on UDN to not use it this way.**
 
-_Credit to Cedric 'eXi' Neukirchen for digging into this and sharing his findings_
+_Credit to Cedric 'eXi' Neukirchen for digging into this and sharing his findings - You can [read his complete post here](https://forums.unrealengine.com/t/excessive-anim-init-time-very-large-iteration-of-cached-pose-hierarchies/2616569/5?u=salty_panda_st) for all the technical details_
 
 # The Problem
 
-If you are developing on a powerful computer, then you may not have noticed the frame hitch when you switch weapons and therefore layers.
-
-If you swap the layer from an OnRep, the OnRep can trigger before the Main Anim Instance initializes the graph and the sub graph doesn't setup the counters, but uses the ones from the Main Anim Instance.
-
-It will init the sub graph but never sync the counters properly, so it revisits every cached pose multiple times until the whole graph is finished.
+If you are developing on a powerful computer, then you may not have noticed the considerable frame hitch when you switch weapons and therefore layers.
 
 When we build a locomotion system The-Right-Way :tm: we build it to execute as much logic as possible on worker threads to free up the game thread. The game thread exists only to cache properties for use in worker threads. Our animation poses update from worker threads also. However this heavy layer initialization occurs on the game thread.
 
-It doesn't need to be this way. Epic can fix this if they want to. They can even make it link layers on worker threads. But they're now focused on AnimNext and it is unlikely to be solved.
+It doesn't need to be this way. Epic can fix this if they want to. They can even make it link layers on worker threads like Cedric did for his project. But they're now focused on AnimNext and it is unlikely to be solved.
 
 # The Solution
 
