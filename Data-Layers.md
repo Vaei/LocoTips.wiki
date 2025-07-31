@@ -30,6 +30,12 @@ A Data Layer is literally a derived `UDataAsset`. It has some properties. That's
 
 A Data Layer holds references to animation sequences, blendspaces, parameters, etc. that your other systems utilize. Data Layers do not run any logic themselves, do not host any anim nodes themselves. Your actual Anim Layers will often utilize Data Layers.
 
+# Linking Data Layers
+
+We don't link Data Layers. That is the best part. Data Layers can be state based instead of event based.
+
+TODO
+
 # Thread Safety
 
 You only ever access `UDataAsset` as `const UMyDataAsset`, you never write to it. Retrieve the current data layer from the game thread then read from it during a worker thread and you will retain thread safety and not crash.
