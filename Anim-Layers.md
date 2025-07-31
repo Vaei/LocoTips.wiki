@@ -27,12 +27,16 @@ When we build a locomotion system The-Right-Way :tm: we build it to execute as m
 
 It doesn't need to be this way. Epic can fix this if they want to. They can even make it link layers on worker threads. But they're now focused on AnimNext and it is unlikely we will see a solution.
 
-# Data Layers
+# The Solution
 
 > [!IMPORTANT]
-> But that doesn't matter, because anim layers are not necessary or even desirable in this context, there is a **better** way:
+> These problems with Anim Layers do not matter
+> <br>Anim layers are not necessary or even desirable in this context, there is a **better** way:
 > <br>[Data Layers](https://github.com/Vaei/LocoTips/wiki/Data-Layers)
 
 # Control Rig
 
-Control Rig runs on a virtual machine (VM). This VM has a high initialization cost and it initializes every time you switch layers! Doubly whammy for the frame cost.
+> [!CAUTION]
+> Control Rig runs on a virtual machine (VM)
+> <br>This VM has a high initialization cost and it initializes every time you switch layers!
+> <br>Doubly whammy for the frame cost
