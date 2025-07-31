@@ -22,7 +22,7 @@
 * [~~Tooling~~](https://github.com/Vaei/LocoTips/wiki/Tooling)
 
 # Building The System
-* [Structure](https://github.com/Vaei/LocoTips/wiki/Structure)
+* [Building The System](https://github.com/Vaei/LocoTips/wiki/Building-The-System)
 
 # Common Problems
 * [~~Common Solutions~~](https://github.com/Vaei/LocoTips/wiki/Common-Solutions)
