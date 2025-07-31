@@ -1,8 +1,8 @@
 # <img align="right" width=128, height=128 src="https://github.com/user-attachments/assets/77a83fb4-95a2-4d39-b04e-d76b14cd37b4">
 
-> [!IMPORTANT]
-> There are bad practices going around when accessing the main anim instance from another anim instance such as an Anim Layer
-> <br>Those practices are non-performant and not thread safe
+> [!CAUTION]
+> This specifically applies to `ThreadSafeUpdateAnimation()`
+> <br>Accessing the Main Instance during `InitializeAnimation()` or `UpdateAnimation()` should use `GetOwningComponent()->GetAnimInstance()`
 
 # Don't Do This
 
