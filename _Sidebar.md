@@ -4,8 +4,8 @@
 * [~~Performance Considerations~~](https://github.com/Vaei/LocoTips/wiki/Performance-Considerations)
 
 # Required Reading
-* [**Inertialization**](https://github.com/Vaei/LocoTips/wiki/Inertialization)
-* [**Accessing the Main Instance**](https://github.com/Vaei/LocoTips/wiki/Accessing-the-Main-Instance)
+* [Inertialization](https://github.com/Vaei/LocoTips/wiki/Inertialization)
+* [Accessing the Main Instance](https://github.com/Vaei/LocoTips/wiki/Accessing-the-Main-Instance)
 
 # Terrible Practices
 * [~~Anim Layers~~](https://github.com/Vaei/LocoTips/wiki/Anim-Layers)
@@ -26,5 +26,5 @@
 * [~~Update Structuring~~](https://github.com/Vaei/LocoTips/wiki/Update-Structuring)
 
 # Movement Systems
-* [**Sweep For Wall**](https://github.com/Vaei/LocoTips/wiki/Sweep-For-Wall)
-* [**Sweep For Ledge**](https://github.com/Vaei/LocoTips/wiki/Sweep-For-Ledge)
+* [Sweep For Wall](https://github.com/Vaei/LocoTips/wiki/Sweep-For-Wall)
+* [Sweep For Ledge](https://github.com/Vaei/LocoTips/wiki/Sweep-For-Ledge)
