@@ -29,16 +29,91 @@ A Data Asset is a derived `UDataAsset`. It has some properties. That's it.
 
 A Data Asset holds references to animation sequences, blendspaces, parameters, etc. that your other systems utilize. Data Assets do not run any logic themselves, do not host any anim nodes themselves. Your actual Anim Layers will often utilize Data Assets.
 
-# Anim Graph Implementation
-
-TODO
+To get started all you need to do is create a data asset, e.g. `UAnimData : public UDataAsset`. Add the properties that your Anim Instances will use. Both your Main Anim Instance and your Anim Layers will have access to this.
 
 # Linking Data Assets
 
-We don't link Data Assets. That is the best part. Data Assets can be state based instead of event based.
+That's the best part - We don't link Data Assets. Data Assets can be state based instead of event based.
 
-TODO
+Anim Layers: `OnWeaponChanged()` -> `LinkAnimClassLayers(NewLayer)`
+Data Assets: `GetCurrentDataAsset()`
 
 # Thread Safety
 
 You only ever access `UDataAsset` as `const UMyDataAsset`, you never write to it. Retrieve the current Data Asset from the game thread then read from it during a worker thread and you will retain thread safety and not crash.
+
+# Anim Graph Implementation
+
+Declare the following properties and functions:
+
+```cpp
+UPROPERTY()
+TObjectPtr<const UAnimData> CurrentAnimData;
+
+UPROPERTY(Transient, DuplicateTransient)
+TObjectPtr<const UAnimData> PrevAnimData;
+
+UFUNCTION(BlueprintPure, Category=Animation, meta=(BlueprintThreadSafe))
+const UAnimData* GetCurrentAnimData() const
+{
+	return CurrentAnimData != nullptr ? CurrentAnimData.Get() : GetDefault<UAnimData>();
+}
+
+UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=Properties)
+bool bAnimDataChanged = false;
+
+virtual void NativeThreadSafeLayerChanged() {}
+```
+
+This setup ensures you never have a `nullptr` for `AnimData()` so you don't need to bother null checking which gets clunky.
+
+In the ctor make sure to initialize these properties
+
+```cpp
+UMyAnimInstance::UMyAnimInstance()
+	: CurrentAnimData(GetDefault<UAnimData>())
+	, PrevAnimData(GetDefault<UAnimData>())
+{}
+```
+
+Retrieve the current anim data from your character (or wherever)
+
+```cpp
+void UMyAnimInstance::NativeUpdateAnimation(float DeltaTime)
+{
+    CurrentAnimData = Character->GetCurrentAnimData();
+    Super::NativeUpdateAnimation(DeltaTime);  // Only required if inheriting something other than UAnimInstance
+
+    // Retrieve game thread properties
+}
+```
+
+Example implementation on Character
+
+```cpp
+const UAnimData* GetCurrentAnimData()
+{
+    // return bHasPistol ? PistolAnimData : UnarmedAnimData;
+    return GetCurrentWeapon() ? GetCurrentWeapon()->AnimData : UnarmedAnimData;
+}
+```
+
+Utilize the AnimData
+
+```cpp
+void UMyAnimInstance::NativeThreadSafeUpdateAnimation(float DeltaTime)
+{
+    bAnimDataChanged = CurrentAnimData != PrevAnimData;
+    if (bAnimDataChanged)
+    {
+        NativeThreadSafeAnimDataChanged();
+    }
+
+    Super::NativeThreadSafeUpdateAnimation(DeltaTime);  // Only required if inheriting something other than UAnimInstance
+
+    // DO WORK, e.g.:
+    SomeInterpAlpha = FMath::FInterpTo(SomeInterpAlpha, SomeInterpGoal, GetCurrentAnimData()->InterpGoalRate);
+
+    PrevAnimData = CurrentAnimData;
+}
+```
