@@ -2,9 +2,6 @@
 * [~~The Right Way~~](https://github.com/Vaei/LocoTips/wiki/The-Right-Way)
 * [~~How Things Work~~](https://github.com/Vaei/LocoTips/wiki/How-Things-Work-TODO)
 
-# Foundation
-* [~~Choosing your Ugliness~~](https://github.com/Vaei/LocoTips/wiki/Choosing-your-Ugliness)
-
 # Required Reading
 * [**Inertialization**](https://github.com/Vaei/LocoTips/wiki/Inertialization)
 * [**Accessing the Main Instance**](https://github.com/Vaei/LocoTips/wiki/Accessing-the-Main-Instance)
@@ -17,7 +14,7 @@
 * [~~Skeleton-Bound Anim Graphs~~](https://github.com/Vaei/LocoTips/wiki/Skeleton-Bound-Anim-Graphs)
 
 # Great Practices
-* [~~Data Layers~~](https://github.com/Vaei/LocoTips/wiki/Data-Layers)
+* [~~Data Assets~~](https://github.com/Vaei/LocoTips/wiki/Data-Assets)
 * [~~Animation States~~](https://github.com/Vaei/LocoTips/wiki/Animation-States)
 * [~~Animation Templates~~](https://github.com/Vaei/LocoTips/wiki/Animation-Templates)
 * [~~Tooling~~](https://github.com/Vaei/LocoTips/wiki/Tooling)
