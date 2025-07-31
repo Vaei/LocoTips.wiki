@@ -18,15 +18,21 @@ A good locomotion system uses **both**.
 
 If you read about [Anim Layers](https://github.com/Vaei/LocoTips/wiki/Anim-Layers) you already know Lyra is largely responsible for the wide-spread misuse of Anim Layers.
 
-# What is a Data Asset
+# What is an Anim Data Asset
 
 _In the context of a locomotion system_
 
-A Data Asset is a derived `UDataAsset`. It has some properties. That's it.
+An Anim Data Asset is a derived `UDataAsset`. It has some properties. That's it.
 
 A Data Asset holds references to animation sequences, blendspaces, parameters, etc. that your other systems utilize. Data Assets do not run any logic themselves, do not host any anim nodes themselves. Your actual Anim Layers will often utilize Data Assets.
 
 To get started all you need to do is create a data asset, e.g. `UAnimData : public UDataAsset`. Add the properties that your Anim Instances will use. Both your Main Anim Instance and your Anim Layers will have access to this.
+
+## Example Anim Data Asset
+
+This is an Anim Data Asset from my own project:
+
+<img width="682" height="964" alt="image" src="https://github.com/user-attachments/assets/5f686eb9-debc-422a-b9a5-315fcd08eec3" />
 
 # Linking Data Assets
 
@@ -178,6 +184,14 @@ const UAnimData* UMyAnimLayer::GetCurrentAnimData() const
 > `HasValidMainAnim()` exists because it can return `false` in `NativeInitializeAnimation()`
 > <br>During `NativeInitializeAnimation()` you should actually get it from the game thread `GetOwningComponent()->GetAnimInstance()`
 
+# Caveats
+
+When you load in and Begin Play there may be a noticeable T-Pose for a frame or two.
+
+No reasonable game allows your mesh to render immediately and as such, it is considered a non-issue.
+
+Hide the character, perform initialization (e.g. receive player state, player controller), then maybe give it 0.2-0.5s extra, then show the character and load it in using a Niagara 'spawn in' effect. It only takes a brief moment for the player, but you won't see anything, and it looks good.
+
 # All Done!
 
 > [!IMPORTANT]
@@ -227,4 +241,48 @@ PrivateDependencyModuleNames.AddRange(
         "AnimGraphRuntime",
     }
 );
+```
+
+## Custom Tooling
+
+Anim Data Assets can be really fast to setup once you create some custom tooling.
+
+My own project has the following functionality for processing Anim Data Assets:
+
+<img width="761" height="129" alt="image" src="https://github.com/user-attachments/assets/5a4598c1-5e35-4aa7-bfa9-3707909eb559" />
+
+<img width="658" height="614" alt="image" src="https://github.com/user-attachments/assets/8bb77277-0f18-4d4c-9ebb-5b869ab4ac18" />
+
+This allows me to duplicate a data asset and then manage it's data, or bulk replace using replace/with. It takes only moments so long as the animation names align.
+
+You can also create tools that populate all properties and allow selectively transferring them.
+
+Here is my function for copying properties from one data asset to another. You can use this as a building block to create your own tools.
+
+```cpp
+bool UMyEditorLib::CopyDataAssetProperties_Internal(const UDataAsset* Source, UDataAsset* Target)
+{
+	bool bCopiedAny = false;
+	
+	constexpr EFieldIterationFlags FieldItrFlags = EFieldIterationFlags::IncludeSuper;
+	for (TFieldIterator<FProperty> PropertyIt(Source->GetClass(), FieldItrFlags); PropertyIt; ++PropertyIt)
+	{
+		const FProperty* Property = *PropertyIt;
+		const FName PropertyName = Property->GetFName();
+		const FProperty* const TargetProperty = FindFProperty<FProperty>(Target->GetClass(), PropertyName, FieldItrFlags);
+
+		const void* SourceData = Property->ContainerPtrToValuePtr<void>(Source);
+
+		// Set the property on the target if it exists
+		if (TargetProperty && TargetProperty->SameType(Property))
+		{
+			void* TargetData = TargetProperty->ContainerPtrToValuePtr<void>(Target);
+			Property->CopyCompleteValue(TargetData, SourceData);
+
+			bCopiedAny = true;
+		}
+	}
+
+	return bCopiedAny;
+}
 ```
