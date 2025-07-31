@@ -12,14 +12,16 @@
 
 # Terrible Practices
 * [Anim Layers](https://github.com/Vaei/LocoTips/wiki/Stop-Abusing-Anim-Layers)
-* [Runtime Retargeting](https://github.com/Vaei/LocoTips/wiki/Runtime-Retargeting)
-* [Control Rig](https://github.com/Vaei/LocoTips/wiki/Replacing-Control-Rig)
-* [Anim Notifies](https://github.com/Vaei/LocoTips/wiki/Anim-Notifies)
-* [Skeleton-Bound Anim Graphs](https://github.com/Vaei/LocoTips/wiki/Skeleton-Bound-Anim-Graphs)
+* [~~Runtime Retargeting~~](https://github.com/Vaei/LocoTips/wiki/Runtime-Retargeting)
+* [~~Control Rig~~](https://github.com/Vaei/LocoTips/wiki/Replacing-Control-Rig)
+* [~~Anim Notifies~~](https://github.com/Vaei/LocoTips/wiki/Anim-Notifies)
+* [~~Skeleton-Bound Anim Graphs~~](https://github.com/Vaei/LocoTips/wiki/Skeleton-Bound-Anim-Graphs)
 
 # Great Practices
-* [Data Layers](https://github.com/Vaei/LocoTips/wiki/Data-Layers-Not-Anim-Layers)
-* [Animation Templates](https://github.com/Vaei/LocoTips/wiki/Animation-Templates)
+* [~~Data Layers~~](https://github.com/Vaei/LocoTips/wiki/Data-Layers-Not-Anim-Layers)
+* [~~Animation States~~](https://github.com/Vaei/LocoTips/wiki/Animation-States)
+* [~~Animation Templates~~](https://github.com/Vaei/LocoTips/wiki/Animation-Templates)
+* [~~Tooling~~](https://github.com/Vaei/LocoTips/wiki/Tooling)
 
 # Common Problems
 * [~~Common Solutions~~](https://github.com/Vaei/LocoTips/wiki/Common-Solutions)
