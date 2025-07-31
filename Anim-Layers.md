@@ -5,7 +5,6 @@
 
 > [!IMPORTANT]
 > Animation Layers are not suited to weapon switching
-> <br>But they do have their use
 
 > [!NOTE]
 > Lyra has different Anim Layers for each weapon. There is a Rifle layer and a Pistol layer, etc.
