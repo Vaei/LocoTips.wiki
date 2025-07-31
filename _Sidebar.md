@@ -8,7 +8,7 @@
 * [Accessing the Main Instance](https://github.com/Vaei/LocoTips/wiki/Accessing-the-Main-Instance)
 
 # Terrible Practices
-* [~~Anim Layers~~](https://github.com/Vaei/LocoTips/wiki/Anim-Layers)
+* [Anim Layers](https://github.com/Vaei/LocoTips/wiki/Anim-Layers)
 * [~~Runtime Retargeting~~](https://github.com/Vaei/LocoTips/wiki/Runtime-Retargeting)
 * [~~Control Rig~~](https://github.com/Vaei/LocoTips/wiki/Replacing-Control-Rig)
 * [~~Anim Notifies~~](https://github.com/Vaei/LocoTips/wiki/Anim-Notifies)
