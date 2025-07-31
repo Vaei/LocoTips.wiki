@@ -72,7 +72,7 @@ const UAnimData* GetCurrentAnimData() const
 UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=Properties)
 bool bAnimDataChanged = false;
 
-virtual void NativeThreadSafeLayerChanged() {}
+virtual void NativeThreadSafeAnimDataChanged() {}
 ```
 
 This setup ensures you never have a `nullptr` for `AnimData()` so you don't need to bother null checking which gets clunky.
