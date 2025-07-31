@@ -12,7 +12,7 @@
 
 **However, they have since said on UDN to not use it this way.**
 
-_Credit to Cedric 'eXi' Neukirchen for digging into this and sharing his findings - You can [read his complete post here](https://forums.unrealengine.com/t/excessive-anim-init-time-very-large-iteration-of-cached-pose-hierarchies/2616569/5?u=salty_panda_st) for all the technical details_
+_Credit to Cedric 'eXi' Neukirchen for digging into this and sharing his findings - You can [read his detailed post here](https://forums.unrealengine.com/t/excessive-anim-init-time-very-large-iteration-of-cached-pose-hierarchies/2616569/5?u=salty_panda_st)_
 
 # The Problem
 
