@@ -24,7 +24,7 @@ It will init the sub graph but never sync the counters properly, so it revisits 
 
 When we build a locomotion system The-Right-Way :tm: we build it to execute as much logic as possible on worker threads to free up the game thread. The game thread exists only to cache properties for use in worker threads. Our animation poses update from worker threads also. However this heavy layer initialization occurs on the game thread.
 
-It doesn't need to be this way. Epic can fix this if they want to. They can even make it link layers on worker threads. But they're now focused on AnimNext and it is unlikely we will see a solution.
+It doesn't need to be this way. Epic can fix this if they want to. They can even make it link layers on worker threads. But they're now focused on AnimNext and it is unlikely to be solved.
 
 # The Solution
 
