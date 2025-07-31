@@ -22,9 +22,6 @@
 # Building Your System
 * [~~Building Your System~~](https://github.com/Vaei/LocoTips/wiki/Building-Your-System)
 
-# Common Problems
-* [~~Common Solutions~~](https://github.com/Vaei/LocoTips/wiki/Common-Solutions)
-
 # Movement Systems
 * [**Sweep For Wall**](https://github.com/Vaei/LocoTips/wiki/Sweep-For-Wall)
 * [**Sweep For Ledge**](https://github.com/Vaei/LocoTips/wiki/Sweep-For-Ledge)
