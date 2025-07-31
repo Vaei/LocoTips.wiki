@@ -19,6 +19,7 @@
 
 # Great Practices
 * [Data Layers](https://github.com/Vaei/LocoTips/wiki/Data-Layers-Not-Anim-Layers)
+* [Animation Templates](https://github.com/Vaei/LocoTips/wiki/Animation-Templates)
 
 # Common Problems
 * [~~Common Solutions~~](https://github.com/Vaei/LocoTips/wiki/Common-Solutions)
