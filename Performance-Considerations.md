@@ -27,3 +27,13 @@ DefaultEngine.ini
 [/Script/Engine.AnimationSettings]
 bTickAnimationOnSkeletalMeshInit=False
 ```
+
+# Worker Threads
+
+TODO warn about bp usage
+
+TODO cache game thread update
+
+TODO process worker thread threadsafeupdate
+
+TODO fast path TODO icon
