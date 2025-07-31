@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > There are bad practices going around when accessing the main anim instance from another anim instance such as an Anim Layer
-> <br>These practices are non-performant and not thread safe
+> <br>Those practices are non-performant and not thread safe
 
 # Don't Do This
 
