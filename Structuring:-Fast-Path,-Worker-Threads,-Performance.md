@@ -7,6 +7,8 @@
 
 # Technical Details
 
+If you want to skip to the implementation - [Click here](https://github.com/Vaei/LocoTips/wiki/Structuring%3A-Fast-Path%2C-Worker-Threads%2C-Performance#implementation)
+
 ## Worker Threads
 
 Worker Threads update asynchronously away from the Game Thread. This means that they are the best bang for buck in terms of performance.
@@ -59,7 +61,7 @@ Use the drop-down arrow to select the property you wish to access
 
 <img width="337" height="96" alt="image" src="https://github.com/user-attachments/assets/f6a28666-7bb9-42a9-8831-85df30be3e53" />
 
-# Blueprint or C++
+## Blueprint or C++
 
 Locomotion systems might appear to be a visual task and suited to blueprint development after you've spent some time working in the anim graphs, but it needs to be said:
 
@@ -73,7 +75,7 @@ For an actual production game, running your animation in a virtual machine is _e
 
 Blueprint also has extremely limited capability to add editor tooling. Manually setting up each animation by hand can be a tedious task, even for the most simple of systems, and prone to user error.
 
-# Async Initialization
+## Async Initialization
 
 By default animation initialization runs on the game thread, despite the option being added in 4.19 the default never changed.
 
@@ -92,9 +94,7 @@ bTickAnimationOnSkeletalMeshInit=False
 > [!CAUTION]
 > There is a known bug associated with this and [Anim Layers](https://github.com/Vaei/LocoTips/wiki/Anim-Layers)
 
-# Implementation
-
-# Control Rig
+## Control Rig
 
 Control Rig is totally acceptable to use, but with consideration:
 
@@ -106,4 +106,42 @@ Control Rig also runs in a virtual machine called RigVM. It is fast on update bu
 > <br>The Aim Math is awesome too, but you can convert `RigUnit_AimBone.h` to a static C++ function instead
 > <br>You can do the same for any other Control Rig functionality
 
-I personally do not use Control Rig anymore - after adopting what I needed as an anim graph node or static function, Control Rig became redundant and a needless cost/consideration. Epic strongly promotes Control Rig for it's capability to create animations within Unreal Engine, and it does that very well. There are valid use-cases for it.
+I personally do not use Control Rig anymore - after adopting what I needed as an anim graph node or static function, Control Rig became redundant and a needless cost/consideration.
+
+Epic strongly promotes Control Rig for it's capability to create animations within Unreal Engine, and it does that very well. There are valid use-cases for it, especially if you don't want to spend the time converting anything.
+
+# Implementation
+
+## Stage 1: Game Thread Caching
+
+Anything you need to work with that belongs on a Game Thread Object such as a `UObject` or `AActor` should be retrieved and stored as a property.
+
+```cpp
+virtual void NativeUpdateAnimation(float DeltaTime) override;
+```
+<img width="776" height="281" alt="image" src="https://github.com/user-attachments/assets/53d6afe3-d23d-48f8-9621-3f153720f348" />
+
+> [!WARNING]
+> We do not use Property Access here
+
+## Stage 2: Worker Thread Processing
+
+We use the properties we cached from Game Thread Objects here to compute various results we want to utilize in our Anim Graph.
+
+```cpp
+virtual void NativeThreadSafeUpdateAnimation(float DeltaTime) override;
+```
+
+<img width="1288" height="292" alt="image" src="https://github.com/user-attachments/assets/cc36aad5-4248-46e2-870f-db6e9d4ef551" />
+
+## Stage 3: Anim Graph
+
+Now we use the result of the processed properties from the Worker Threads to apply to our Anim Graph Nodes.
+
+<img width="641" height="227" alt="image" src="https://github.com/user-attachments/assets/04caed60-babb-42e3-a90a-04b43ff36ac4" />
+
+# Advanced Implementation
+
+You may notice that you lose fast path even from animation transitions, especially when using common nodes that reference the remaining animation state time, weight, etc.
+
+You can retrieve these in C++, as well as in the bound functions for your Anim Graph Nodes. This is not covered here, but may be in the future if there is considerable demand.
