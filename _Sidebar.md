@@ -15,7 +15,6 @@
 
 # Building Blocks
 * [Building Your System](https://github.com/Vaei/LocoTips/wiki/Building-Your-System)
-* [~~Update Structuring~~](https://github.com/Vaei/LocoTips/wiki/Update-Structuring)
 
 # Movement Systems
 * [Sweep For Wall](https://github.com/Vaei/LocoTips/wiki/Sweep-For-Wall)
