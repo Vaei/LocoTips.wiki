@@ -16,7 +16,7 @@
 
 # Great Practices
 * [Anim Data Assets](https://github.com/Vaei/LocoTips/wiki/Anim-Data-Assets)
-* [~~Animation States~~](https://github.com/Vaei/LocoTips/wiki/Animation-States)
+* [Animation States](https://github.com/Vaei/LocoTips/wiki/Animation-States)
 * [~~Animation Templates~~](https://github.com/Vaei/LocoTips/wiki/Animation-Templates)
 * [~~Tooling~~](https://github.com/Vaei/LocoTips/wiki/Tooling)
 
