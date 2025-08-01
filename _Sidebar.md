@@ -1,7 +1,3 @@
-# General Knowledge
-* [~~The Right Way~~](https://github.com/Vaei/LocoTips/wiki/The-Right-Way)
-* [~~How Things Work~~](https://github.com/Vaei/LocoTips/wiki/How-Things-Work-TODO)
-
 # Required Reading
 * [Inertialization](https://github.com/Vaei/LocoTips/wiki/Inertialization)
 * [Structuring: Fast Path, Worker Threads, Performance](https://github.com/Vaei/LocoTips/wiki/Structuring:-Fast-Path,-Worker-Threads,-Performance)
