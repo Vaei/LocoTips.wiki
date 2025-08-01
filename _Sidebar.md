@@ -5,7 +5,7 @@
 
 # Terrible Practices
 * [Anim Layers](https://github.com/Vaei/LocoTips/wiki/Anim-Layers)
-* [~~Anim Notifies~~](https://github.com/Vaei/LocoTips/wiki/Anim-Notifies)
+* [Anim Notifies](https://github.com/Vaei/LocoTips/wiki/Anim-Notifies)
 
 # Great Practices
 * [Anim Data Assets](https://github.com/Vaei/LocoTips/wiki/Anim-Data-Assets)
