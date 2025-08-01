@@ -17,7 +17,7 @@ It is not.
 
 You have nearly finished your game. You have filled your world(s). And now either yourself, your testers, or your players have started complaining about bugs.
 
-Maybe you got stuck in `MOVE_Flying` movement mode after a montage despite your notify state putting you back in `MOVE_Falling`. Or your Evade's invulnerability frames sometimes don't work. Or your reload never provided the ammo.
+Maybe you got stuck in `MOVE_Flying` movement mode after a montage despite your notify putting you back in `MOVE_Falling`. Or your Evade's invulnerability frames sometimes don't work. Or your reload never provided the ammo.
 
 # The Problem
 
