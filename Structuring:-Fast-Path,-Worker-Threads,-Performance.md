@@ -95,3 +95,15 @@ bTickAnimationOnSkeletalMeshInit=False
 # Implementation
 
 # Control Rig
+
+Control Rig is totally acceptable to use, but with consideration:
+
+Control Rig also runs in a virtual machine called RigVM. It is fast on update but very slow on initialize. It will initialize when you change Anim Layers.
+
+> [!TIP]
+> Control Rig is great for animating within Unreal Engine
+> <br>It's FBIK is also great, but you can grab my [Anim Graph Node](https://github.com/Vaei/FBIK) that wraps the solver instead
+> <br>The Aim Math is awesome too, but you can convert `RigUnit_AimBone.h` to a static C++ function instead
+> <br>You can do the same for any other Control Rig functionality
+
+I personally do not use Control Rig anymore - after adopting what I needed as an anim graph node or static function, Control Rig became redundant and a needless cost/consideration. Epic strongly promotes Control Rig for it's capability to create animations within Unreal Engine, and it does that very well. There are valid use-cases for it.
