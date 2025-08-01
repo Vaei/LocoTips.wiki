@@ -5,7 +5,6 @@
 
 # Terrible Practices
 * [Anim Layers](https://github.com/Vaei/LocoTips/wiki/Anim-Layers)
-* [~~Runtime Retargeting~~](https://github.com/Vaei/LocoTips/wiki/Runtime-Retargeting)
 * [~~Anim Notifies~~](https://github.com/Vaei/LocoTips/wiki/Anim-Notifies)
 
 # Great Practices
