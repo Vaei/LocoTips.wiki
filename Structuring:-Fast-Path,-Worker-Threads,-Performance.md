@@ -110,6 +110,14 @@ I personally do not use Control Rig anymore - after adopting what I needed as an
 
 Epic strongly promotes Control Rig for it's capability to create animations within Unreal Engine, and it does that very well. There are valid use-cases for it, especially if you don't want to spend the time converting anything.
 
+## Runtime Retargeting
+
+> [!CAUTION]
+> Just... don't.
+> <br>Unless its a singleplayer game with very few characters
+> <br>It is extremely demanding and will eat your performance
+> <br>[Use Animation Templates instead](https://github.com/Vaei/LocoTips/wiki/Animation-Templates)
+
 # Implementation
 
 ## Stage 1: Game Thread Caching
