@@ -13,7 +13,7 @@ A lot of modern developers now decry this adage because of notifies. They think 
 
 It is not.
 
-# Its Lying in Wait
+## Its Lying in Wait
 
 You have nearly finished your game. You have filled your world(s). And now either yourself, your testers, or your players have started complaining about bugs.
 
