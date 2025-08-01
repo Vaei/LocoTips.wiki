@@ -5,6 +5,7 @@
 
 # Required Reading
 * [Inertialization](https://github.com/Vaei/LocoTips/wiki/Inertialization)
+* [Structuring](https://github.com/Vaei/LocoTips/wiki/Structuring)
 * [Accessing the Main Instance](https://github.com/Vaei/LocoTips/wiki/Accessing-the-Main-Instance)
 
 # Terrible Practices
