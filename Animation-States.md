@@ -46,11 +46,21 @@ You can steal the boilerplate from my [Simple Locomotion Plugin](https://github.
 
 Direct link to `SimpleAnimSets`: [Header](https://github.com/Vaei/SimpleLocomotion/blob/main/Source/SimpleLocomotion/Public/SimpleSets.h) & [Source](https://github.com/Vaei/SimpleLocomotion/blob/main/Source/SimpleLocomotion/Private/SimpleSets.cpp)
 
-On the surface this is a `TMap<AnimStateTag, TMap<StanceStateTag<Animation/Struct>>` - pseudo only, you can't actually nest TMaps like that, so we nest structs containing TMaps.
+On the surface this is a `TMap<AnimStateTag, TMap<StanceStateTag, Animation/Struct>>` - You can't actually nest TMaps like that, so we nest structs containing TMaps.
 
 We also include `Fallbacks`. This simply means "if the current state/stance is not available, fallback to this one instead". By default every anim state will fallback to the default state, unless you specifically add a fallback mapping, e.g. you can make `State_AimDownSights` fallback to `State_SomethingElse` instead of `State_Default`.
 
 We go a lot further than just states and stances. We include gaits, cardinals, and so forth. Refer to `SimpleLocomotion` for more examples.
+
+## Usage
+
+> [!IMPORTANT]
+> While there is a lot of boilerplate under the hood - that boilerplate is reasonably organized
+> <br>And what everyone actually interfaces with is tidy and spaghetti-less
+
+With your Animation Player/Evaluator Animation Sequence set to `Dynamic` and you have an `OnUpdate` function bound:
+
+<img width="1186" height="464" alt="image" src="https://github.com/user-attachments/assets/fa7f5af7-7f54-48f0-b280-140c85313338" />
 
 ## How Things Work
 
