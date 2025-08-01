@@ -127,6 +127,6 @@ This is an example from my own system showing the `Start` state you saw above:
 
 # Next Steps
 
-1. Learn [How to Structure your System](https://github.com/Vaei/LocoTips/wiki/Structuring:-Fast-Path,-Worker-Threads,-Performance)
+1. Learn how to [Structure your System](https://github.com/Vaei/LocoTips/wiki/Structuring:-Fast-Path,-Worker-Threads,-Performance)
 1. Implement [Anim Data Assets](https://github.com/Vaei/LocoTips/wiki/Anim-Data-Assets)
 1. Optional: Implement [Animation States](https://github.com/Vaei/LocoTips/wiki/Animation-States)
