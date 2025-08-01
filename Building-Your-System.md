@@ -1,8 +1,5 @@
 # <img align="right" width=128, height=128 src="https://github.com/user-attachments/assets/77a83fb4-95a2-4d39-b04e-d76b14cd37b4">
 
-> [!CAUTION]
-> WORK IN PROGRESS
-
 > [!IMPORTANT]
 > This page assumes you have read the following:
 > <br>[Anim Layers](https://github.com/Vaei/LocoTips/wiki/Anim-Layers)
@@ -126,5 +123,9 @@ This is the `Locomotion` Anim Layer Group. Here you implement the Locomotion Lay
 
 This is an example from my own system showing the `Start` state you saw above:
 
-
 <img width="1321" height="394" alt="UnrealEditor-Win64-DebugGame_2025-07-31_13-30-10" src="https://github.com/user-attachments/assets/70d3b01f-438f-49e8-8bea-6ee79f97dac4" />
+
+# Next Steps
+
+1. Implement [Anim Data Assets](https://github.com/Vaei/LocoTips/wiki/Anim-Data-Assets)
+2. Optional: Implement [Animation States](https://github.com/Vaei/LocoTips/wiki/Animation-States)
