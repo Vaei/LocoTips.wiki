@@ -1,0 +1,97 @@
+# <img align="right" width=128, height=128 src="https://github.com/user-attachments/assets/77a83fb4-95a2-4d39-b04e-d76b14cd37b4">
+
+> [!IMPORTANT]
+> Animation performance is absolutely critical for games with large character counts
+> <br>Building it the right way from the beginning will save you a lot of work later
+> <br>This page will provide both the explanation as well as the structure to use to achieve the best performance
+
+# Technical Details
+
+## Worker Threads
+
+Worker Threads update asynchronously away from the Game Thread. This means that they are the best bang for buck in terms of performance.
+
+This is also what Fast Path is. Its the same thing. If you are on the "Fast Path" then you are updating on a Worker Thread.
+
+### Fast Path
+
+The way Fast Path is presented to the developer is abysmal. Do you see this lightning icon?
+
+<img width="686" height="300" alt="image" src="https://github.com/user-attachments/assets/ae8a525e-b3c2-4612-8387-3afc4277309a" />
+
+The lightning icon means it uses Fast Path. However take note of the Layered blend per bone node to the left. It has no lightning node. But it will still use Fast Path, because the only time an animation node will _not_ use Fast Path is if it has a property that is updated from Blueprint.
+
+As such, Epic decided it would be redundant to have that icon appear if a node can only ever use Fast Path, instead of adding the icon to any node that uses Fast Path. Confused? You should be. Epic's decision was incorrect.
+
+### Warn About Blueprint Usage
+
+There is no need to rely on the icon to determine if you are using the Fast Path.
+
+If you select `Class Settings` you can enable `bWarnAboutBlueprintUsage`. Now if you lose Fast Path, you will get a compiler warning both in the Compiler Results and on the specific Anim Graph Node.
+
+Enabling this option is always the first thing I do.
+
+### Forfeiting Fast Path
+
+Sometimes you might not mind losing Fast Path and updating on the Game Thread. If you have complex logic that rarely runs, you might be willing to sacrifice Fast Path and update on the Game Thread in those rare moments to simplify your work.
+
+So long as non-Fast Path nodes are not in the pose update chain, then they will all update on Worker Threads. If any node in the chain is not Fast Path, they will all update on the Game Thread.
+
+## Accessing Threaded Properties
+
+### C++
+
+There is no C++ equivalent of the `Property Access` node but it would be entirely redundant.
+
+If you need to access a property on the Main Anim Graph from a Sub Anim Graph such as a Linked Layer - You can read how to do this in [Access the Main Instance](https://github.com/Vaei/LocoTips/wiki/Accessing-the-Main-Instance)
+
+### Blueprint
+
+We use Property Access to retrieve properties that were cached from the game thread when updating in worker threads - these functions are designated as `ThreadSafe[Update/etc.]`
+
+Property Access is very fast.
+
+Press Tab or RMB and type `pr acc` in the context menu to retrieve a `Property Access` node
+
+<img width="187" height="78" alt="image" src="https://github.com/user-attachments/assets/3a06d61c-f5e6-4226-9721-9b84505bbf8d" />
+
+Use the drop-down arrow to select the property you wish to access
+
+<img width="337" height="96" alt="image" src="https://github.com/user-attachments/assets/f6a28666-7bb9-42a9-8831-85df30be3e53" />
+
+# Blueprint or C++
+
+Locomotion systems might appear to be a visual task and suited to blueprint development after you've spent some time working in the anim graphs, but it needs to be said:
+
+> [!CAUTION]
+> Locomotion Systems cannot be built well in Blueprint and require C++
+
+> [!TIP]
+> You can of course build your single player hobby project with 5 characters fully in BP, and when you are learning you should do exactly this for the iteration times
+
+For an actual production game, running your animation in a virtual machine is _extremely_ expensive. Blueprint runs in a virtual machine. This cost adds up when it spans multiple characters and you require budget for other things.
+
+Blueprint also has extremely limited capability to add editor tooling. Manually setting up each animation by hand can be a tedious task, even for the most simple of systems, and prone to user error.
+
+# Async Initialization
+
+By default animation initialization runs on the game thread, despite the option being added in 4.19 the default never changed.
+
+Open your project settings and disable `bTickAnimationOnSkeletalMeshInit`
+
+Alternatively add it directly to your `DefaultEngine.ini`
+
+```ini
+[/Script/Engine.AnimationSettings]
+bTickAnimationOnSkeletalMeshInit=False
+```
+
+> [!WARNING]
+> This may have side effects - Test thoroughly if its an existing system
+
+> [!CAUTION]
+> There is a known bug associated with this and [Anim Layers](https://github.com/Vaei/LocoTips/wiki/Anim-Layers)
+
+# Implementation
+
+# Control Rig
