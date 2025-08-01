@@ -20,7 +20,6 @@
 
 # Building Blocks
 * [Building Your System](https://github.com/Vaei/LocoTips/wiki/Building-Your-System)
-* [~~Accessors~~](https://github.com/Vaei/LocoTips/wiki/Accessors)
 * [~~Update Structuring~~](https://github.com/Vaei/LocoTips/wiki/Update-Structuring)
 
 # Movement Systems
