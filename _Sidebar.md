@@ -16,6 +16,9 @@
 # Building Blocks
 * [Building Your System](https://github.com/Vaei/LocoTips/wiki/Building-Your-System)
 
+# Bonus Reading
+* [~~Pose Driver Setup~~](https://github.com/Vaei/LocoTips/wiki/Pose-Driver-Setup)
+
 # Movement Systems
 * [Sweep For Wall](https://github.com/Vaei/LocoTips/wiki/Sweep-For-Wall)
 * [Sweep For Ledge](https://github.com/Vaei/LocoTips/wiki/Sweep-For-Ledge)
