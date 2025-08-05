@@ -52,7 +52,7 @@ You can get [PlayMontagePro](https://github.com/Vaei/PlayMontagePro) here for fr
 ## TL;DR
 
 > [!CAUTION]
-> A high DeltaTime means Notifies get skipped because animation is not relevant on the next update
+> A high DeltaTime means Notifies get skipped because animation is not sufficiently relevant on the next update
 
 Notifies are tied to the current weight, which is affected by the blend in and out of the montage.
 
