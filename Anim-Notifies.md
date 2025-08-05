@@ -46,3 +46,77 @@ However, there are many considerations to be handled here - what if the montage 
 I created Play Montage nodes that gather these notifies and manages the timers alongside the notifies, with support for notify states. It also has further functionality such as optionally guaranteeing a notify will trigger even if you offset the start time beyond where the notify lies, and optionally ensuring notifies trigger even if the montage ends before it reaches them.
 
 You can get [PlayMontagePro](https://github.com/Vaei/PlayMontagePro) here for free.
+
+# The Technical Low-Down
+
+## Updating Montages
+
+This is what ticks your current montage:
+
+```cpp
+void UAnimInstance::Montage_UpdateWeight(float DeltaSeconds)
+{
+	// [...snip...]
+
+	for (int32 I=0; I<MontageInstances.Num(); ++I)
+	{
+		if ( MontageInstances[I] )
+		{
+			MontageInstances[I]->UpdateWeight(DeltaSeconds);
+		}
+	}
+}
+```
+
+`FAnimMontageInstance::UpdateWeight()` calls `Blend.Update(DeltaTime);` then `NotifyWeight = Blend.GetBlendedValue();`, which means it is incrementing the `NotifyWeight` by `DeltaTime`.
+
+Then during `FAnimMontageInstance::Advance()` it calls `HandleEvents()` which adds any Queued or Branching Point notifies.
+
+### Queued
+
+This is how it adds `Queued` notifies:
+
+```cpp
+AnimInstance->NotifyQueue.AddAnimNotifies(NotifyContext.ActiveNotifies, NotifyWeight);
+```
+
+Notice that it is passing in that same `NotifyWeight`.
+
+`AddAnimNotifies()` simply falls through to `AddAnimNotifiesToDest()`. This is where all of the filtering logic is performed, including `bTriggerOnFollower`, `bTriggerOnDedicatedServer`, `NotifyTriggerChance`, `NotifyFilterLOD`, **and most critically** `TriggerWeightThreshold`.
+
+This is the condition:
+
+```cpp
+if (bPassesDedicatedServerCheck && Notify->TriggerWeightThreshold <= InstanceWeight && PassesFiltering(Notify) && PassesChanceOfTriggering(Notify))
+```
+
+Now we see the issue with clarity. `Notify->TriggerWeightThreshold <= InstanceWeight`. We updated `InstanceWeight` from `DeltaTime`.
+
+A long `DeltaTime` means that the notify potentially gets evaluated long after the notify was intended to be called. Your framerate affects whether notifies can trigger or not.
+
+### Branching Point
+
+Only branching point notifies will trigger regardless of frame rate, however, only 1 per frame, so if 2 occur on the same frame, then one of these will not trigger.
+
+Epic spells this limitation out for us:
+
+```cpp
+void UAnimMontage::AddBranchingPointMarker(FBranchingPointMarker TickMarker, TMap<float, FAnimNotifyEvent*>& TriggerTimes)
+{
+	// Add Marker
+	BranchingPointMarkers.Add(TickMarker);
+
+	// Check that there is no overlapping marker, as we don't support this.
+	// This would mean one of them is not getting triggered!
+	FAnimNotifyEvent** FoundNotifyEventPtr = TriggerTimes.Find(TickMarker.TriggerTime);
+	if (FoundNotifyEventPtr)
+	{
+		UE_ASSET_LOG(LogAnimMontage, Warning, this, TEXT("Branching Point '%s' overlaps with '%s' at time: %f. One of them will not get triggered!"),
+			*Notifies[TickMarker.NotifyIndex].NotifyName.ToString(), *(*FoundNotifyEventPtr)->NotifyName.ToString(), TickMarker.TriggerTime);
+	}
+	else
+	{
+		TriggerTimes.Add(TickMarker.TriggerTime, &Notifies[TickMarker.NotifyIndex]);
+	}
+}
+```
