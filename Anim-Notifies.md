@@ -49,6 +49,17 @@ You can get [PlayMontagePro](https://github.com/Vaei/PlayMontagePro) here for fr
 
 # The Technical Low-Down
 
+## TL;DR
+
+> [!CAUTION]
+> A high DeltaTime means Notifies get skipped because animation is not relevant on the next update
+
+Notifies are tied to the current weight, which is affected by the blend in and out of the montage.
+
+The weight is updated on render tick, so if your frame rate is low, a significant delta can occur, which means the weight becomes 0 and any notifies between that frame will be skipped over.
+
+In other words, if your game _ever_ hitches, or is simply running at a low fps due to your player's device being a potato, the experience will be unreliable and often very poor and buggy, if you use anim notifies for gameplay critical events.
+
 ## Updating Montages
 
 This is what ticks your current montage:
