@@ -21,7 +21,7 @@ However, the overarching design of a system should not have to rely on a skeleto
 > [!WARNING]
 > There are limitations with animation templates to be aware of
 
-Blend Profiles are not supported with animation templates as of 5.6. This is not major, especially with the advent of [Dead Blending and Inertialization](https://github.com/Vaei/LocoTips/wiki/Inertialization)
+Blend Profiles are not supported with animation templates as of 5.6. This is merely a nice-to-have feature and not important.
 
 Some nodes that require bone names to be specified are not compatible with anim templates. However, it is a non-issue if you [build your system the right way](https://github.com/Vaei/LocoTips/wiki/Building-Your-System)
 
