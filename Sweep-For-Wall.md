@@ -31,7 +31,7 @@ Walls are often pre-cursors to ledges, so we look for walls that start _above_ u
 
 We would also be starting in penetration if we use our current location, we want to pull the capsule back behind us.
 
-<img width="397" height="393" alt="WallHit" src="https://github.com/user-attachments/assets/be229d25-8281-4126-a4f5-16fa280748bd" />
+<img style="height: auto; max-width: 100%;" alt="WallHit" src="https://github.com/user-attachments/assets/be229d25-8281-4126-a4f5-16fa280748bd" />
 
 > [!TIP]
 > Expose some parameters to make your sweeps adjustable
