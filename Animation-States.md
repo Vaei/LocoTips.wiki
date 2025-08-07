@@ -38,7 +38,7 @@ I will share my own implementation, it is up to you how you implement animation 
 
 This is what they look like within my own system. It is very simple, doesn't require any additional content assets, and it is battle tested.
 
-<img width="682" height="964" alt="UnrealEditor-Win64-DebugGame_2025-08-01_10-46-07" src="https://github.com/user-attachments/assets/26e9f388-b2e7-496b-9ea9-a1ec79b842f8" />
+<img style="height: auto; max-width: 100%;" alt="UnrealEditor-Win64-DebugGame_2025-08-01_10-46-07" src="https://github.com/user-attachments/assets/26e9f388-b2e7-496b-9ea9-a1ec79b842f8" />
 
 The biggest downside is the amount of boilerplate that it requires. It is also only available to C++. I personally tuck this away in a dedicated header/class.
 
@@ -60,7 +60,7 @@ We go a lot further than just states and stances. We include gaits, cardinals, a
 
 With your Animation Player/Evaluator Animation Sequence set to `Dynamic` and you have an `OnUpdate` function bound:
 
-<img width="1186" height="464" alt="image" src="https://github.com/user-attachments/assets/fa7f5af7-7f54-48f0-b280-140c85313338" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/fa7f5af7-7f54-48f0-b280-140c85313338" />
 
 ## How Things Work
 
