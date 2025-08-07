@@ -19,7 +19,7 @@ This is also what Fast Path is. Its the same thing. If you are on the "Fast Path
 
 The way Fast Path is presented to the developer is abysmal. Do you see this lightning icon?
 
-<img width="686" height="300" alt="image" src="https://github.com/user-attachments/assets/ae8a525e-b3c2-4612-8387-3afc4277309a" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/ae8a525e-b3c2-4612-8387-3afc4277309a" />
 
 The lightning icon means it uses Fast Path. However take note of the Layered blend per bone node to the left. It has no lightning node. But it will still use Fast Path, because the only time an animation node will _not_ use Fast Path is if it has a property that is updated from Blueprint.
 
@@ -55,11 +55,11 @@ Property Access is very fast.
 
 Press Tab or RMB and type `pr acc` in the context menu to retrieve a `Property Access` node
 
-<img width="187" height="78" alt="image" src="https://github.com/user-attachments/assets/3a06d61c-f5e6-4226-9721-9b84505bbf8d" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/3a06d61c-f5e6-4226-9721-9b84505bbf8d" />
 
 Use the drop-down arrow to select the property you wish to access
 
-<img width="337" height="96" alt="image" src="https://github.com/user-attachments/assets/f6a28666-7bb9-42a9-8831-85df30be3e53" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/f6a28666-7bb9-42a9-8831-85df30be3e53" />
 
 ## Blueprint or C++
 
@@ -127,7 +127,7 @@ Anything you need to work with that belongs on a Game Thread Object such as a `U
 ```cpp
 virtual void NativeUpdateAnimation(float DeltaTime) override;
 ```
-<img width="776" height="281" alt="image" src="https://github.com/user-attachments/assets/53d6afe3-d23d-48f8-9621-3f153720f348" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/53d6afe3-d23d-48f8-9621-3f153720f348" />
 
 > [!WARNING]
 > We do not use Property Access here
@@ -140,13 +140,13 @@ We use the properties we cached from Game Thread Objects here to compute various
 virtual void NativeThreadSafeUpdateAnimation(float DeltaTime) override;
 ```
 
-<img width="1288" height="292" alt="image" src="https://github.com/user-attachments/assets/cc36aad5-4248-46e2-870f-db6e9d4ef551" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/cc36aad5-4248-46e2-870f-db6e9d4ef551" />
 
 ## Stage 3: Anim Graph
 
 Now we use the result of the processed properties from the Worker Threads to apply to our Anim Graph Nodes.
 
-<img width="641" height="227" alt="image" src="https://github.com/user-attachments/assets/04caed60-babb-42e3-a90a-04b43ff36ac4" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/04caed60-babb-42e3-a90a-04b43ff36ac4" />
 
 # Advanced Implementation
 
