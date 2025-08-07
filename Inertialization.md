@@ -32,11 +32,11 @@ Being able to drop the previous state means we can have rapid re-entry into stat
 
 To use it, switch the blend mode from `Standard Blend` to `Inertialization`.
 
-<img width="911" height="169" alt="image" src="https://github.com/user-attachments/assets/f992019b-c972-4b0c-b2de-325cd5512c0f" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/f992019b-c972-4b0c-b2de-325cd5512c0f" />
 
 Then add an `Inertialization` node after everything utilizing inertialization.
 
-<img width="691" height="155" alt="image" src="https://github.com/user-attachments/assets/d9e208f8-56d5-483b-871a-d638107762e0" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/d9e208f8-56d5-483b-871a-d638107762e0" />
 
 That's it.
 
@@ -52,7 +52,7 @@ That's it.
 
 Dead Blending was intended as a drop-in replacement for inertialization and was added in 5.3. Using it is exactly the same as using inertialization, except you swap the Inertialization node for Dead Blending.
 
-<img width="479" height="221" alt="image" src="https://github.com/user-attachments/assets/f0a6a85d-e44f-4fea-85cc-6b9fff91faad" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/f0a6a85d-e44f-4fea-85cc-6b9fff91faad" />
 
 > [!WARNING]
 > Dead Blending can blend imprecisely, so your melee attacks may end up aiming in the wrong direction entirely when blending in certain ways (e.g. upwards instead of ahead when you started moving moments before started attacking)
@@ -67,7 +67,7 @@ Use Standard Blend when you want predictable and safe results. Otherwise, use De
 
 It looks like this:
 
-<img width="906" height="432" alt="image" src="https://github.com/user-attachments/assets/0d47e4c7-bd19-4da7-a2c0-b7f9ca37ec9a" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/0d47e4c7-bd19-4da7-a2c0-b7f9ca37ec9a" />
 
 > [!TIP]
 > The `Blend Poses by bool` node uses `Standard Blend`
