@@ -83,17 +83,17 @@ Add the Procedural Layer States where appropriate for whatever procedurals you w
 
 This is an example from my own system:
 
-<img width="1174" height="520" alt="image" src="https://github.com/user-attachments/assets/fc8eb914-06fd-42ad-b30c-fd77e7fe961c" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/fc8eb914-06fd-42ad-b30c-fd77e7fe961c" />
 
 This is what the `Start` state looks like:
 
-<img width="888" height="163" alt="image" src="https://github.com/user-attachments/assets/0d340ae3-0af9-4d8a-a857-ab0a1517b025" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/0d340ae3-0af9-4d8a-a857-ab0a1517b025" />
 
 After the Locomotion graph runs, I have further Procedural states:
 
-<img width="791" height="296" alt="image" src="https://github.com/user-attachments/assets/1933116a-670f-4697-8742-ed4ae129a0b0" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/1933116a-670f-4697-8742-ed4ae129a0b0" />
 
-<img width="787" height="311" alt="image" src="https://github.com/user-attachments/assets/1b673572-89f0-4ded-b116-d1a1a69d6a61" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/1b673572-89f0-4ded-b116-d1a1a69d6a61" />
 
 > [!NOTE]
 > `AimOffsetState` and `PointingState` use aim offsets and blendspaces, they use local space instead of component space graph nodes, so they go under `Locomotion`
@@ -115,7 +115,7 @@ However, if you have a horse or a dog, or a non-UE5 skeleton, then you will crea
 
 This is an example from my own system showing the `StartWarp` state you saw above:
 
-<img width="1447" height="369" alt="UnrealEditor-Win64-DebugGame_2025-07-31_13-32-06" src="https://github.com/user-attachments/assets/6159f1a7-1b06-4a99-abf8-5a4200b6e63c" />
+<img style="height: auto; max-width: 100%;" alt="UnrealEditor-Win64-DebugGame_2025-07-31_13-32-06" src="https://github.com/user-attachments/assets/6159f1a7-1b06-4a99-abf8-5a4200b6e63c" />
 
 # Locomotion Anim Layer
 
@@ -123,7 +123,7 @@ This is the `Locomotion` Anim Layer Group. Here you implement the Locomotion Lay
 
 This is an example from my own system showing the `Start` state you saw above:
 
-<img width="1321" height="394" alt="UnrealEditor-Win64-DebugGame_2025-07-31_13-30-10" src="https://github.com/user-attachments/assets/70d3b01f-438f-49e8-8bea-6ee79f97dac4" />
+<img style="height: auto; max-width: 100%;" alt="UnrealEditor-Win64-DebugGame_2025-07-31_13-30-10" src="https://github.com/user-attachments/assets/70d3b01f-438f-49e8-8bea-6ee79f97dac4" />
 
 # Next Steps
 
