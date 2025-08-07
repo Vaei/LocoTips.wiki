@@ -26,9 +26,9 @@ It doesn't need to be this way. Epic can fix this if they want to. They can even
 > [!IMPORTANT]
 > These problems with Anim Layers do not matter
 > <br>Anim layers are not necessary or even desirable in this context, there is a **better** way:
-> <br>[Data Layers](https://github.com/Vaei/LocoTips/wiki/Data-Layers)
+> <br>[Anim Data](https://github.com/Vaei/LocoTips/wiki/Anim-Data)
 
-Data Layers are better suited to this task regardless of this bug. They are not merely a workaround for the bug.
+Anim Data Assets are better suited to this task regardless of this bug. They are not merely a workaround for the bug.
 
 # Control Rig
 
