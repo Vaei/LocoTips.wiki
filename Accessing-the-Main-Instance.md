@@ -10,7 +10,7 @@
 UMyAnimInstance* MainAnim = GetOwningComponent()->GetAnimInstance()
 ```
 
-<img width="804" height="158" alt="image" src="https://github.com/user-attachments/assets/4b8c4396-e3e7-42e8-98d6-0c3ee6118131" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/4b8c4396-e3e7-42e8-98d6-0c3ee6118131" />
 
 # Do This
 
@@ -19,7 +19,7 @@ UAnimInstance* AnimInstance = GetProxyOnAnyThread<FAnimInstanceProxy>().GetSkelM
 UMyAnimInstance* MyAnimInstance = CastChecked<UMyAnimInstance>(AnimInstance);
 ```
 
-<img width="713" height="123" alt="image" src="https://github.com/user-attachments/assets/e8a19bd2-24a9-49eb-acba-2ea64ac779c1" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/e8a19bd2-24a9-49eb-acba-2ea64ac779c1" />
 
 > [!NOTE]
 > Property bindings that use the `Property Access` node are fast and thread-safe
