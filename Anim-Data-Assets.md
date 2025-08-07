@@ -32,7 +32,7 @@ To get started all you need to do is create a data asset, e.g. `UAnimData : publ
 
 This is an Anim Data Asset from my own project:
 
-<img width="682" height="964" alt="image" src="https://github.com/user-attachments/assets/5f686eb9-debc-422a-b9a5-315fcd08eec3" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/5f686eb9-debc-422a-b9a5-315fcd08eec3" />
 
 # Linking Data Assets
 
@@ -211,17 +211,17 @@ Hide the character, perform initialization (e.g. receive player state, player co
 
 The `GetCurrentAnimData()` is quite clunky:
 
-<img width="525" height="136" alt="image" src="https://github.com/user-attachments/assets/6b5d5181-1a4f-45c5-ac44-63a0bdc38be0" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/6b5d5181-1a4f-45c5-ac44-63a0bdc38be0" />
 
 Here is a tiny and tidy node you can add to an `UncookedOnly` module with `PreDefault` `LoadingPhase`.
 
 It looks like this:
 
-<img width="376" height="100" alt="image" src="https://github.com/user-attachments/assets/e48cdbf1-a8e9-40e6-a5d5-9b620fd0246f" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/e48cdbf1-a8e9-40e6-a5d5-9b620fd0246f" />
 
 And you grab it like this:
 
-<img width="426" height="118" alt="image" src="https://github.com/user-attachments/assets/1761b9ce-62b6-4226-8762-e2fb9431047b" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/1761b9ce-62b6-4226-8762-e2fb9431047b" />
 
 > [!NOTE]
 > [Get it here - Created in 5.6 and is not likely to be updated](https://gist.github.com/Vaei/d678e9926c0e66252b8b59736a989f21)
@@ -258,9 +258,9 @@ Anim Data Assets can be really fast to setup once you create some custom tooling
 
 My own project has the following functionality for processing Anim Data Assets:
 
-<img width="761" height="129" alt="image" src="https://github.com/user-attachments/assets/5a4598c1-5e35-4aa7-bfa9-3707909eb559" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/5a4598c1-5e35-4aa7-bfa9-3707909eb559" />
 
-<img width="658" height="614" alt="image" src="https://github.com/user-attachments/assets/8bb77277-0f18-4d4c-9ebb-5b869ab4ac18" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/8bb77277-0f18-4d4c-9ebb-5b869ab4ac18" />
 
 This allows me to duplicate a data asset and then manage it's data, or bulk replace using replace/with. It takes only moments so long as the animation names align.
 
