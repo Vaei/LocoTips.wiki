@@ -15,6 +15,7 @@
 
 # Building Blocks
 * [Building Your System](https://github.com/Vaei/LocoTips/wiki/Building-Your-System)
+* [SimpleLocomotion Plugin](https://github.com/Vaei/LocoTips/wiki/Simple-Locomotion)
 
 # Bonus Reading
 * [~~Pose Driver Setup~~](https://github.com/Vaei/LocoTips/wiki/Pose-Driver-Setup)
