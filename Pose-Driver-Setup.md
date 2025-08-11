@@ -31,7 +31,7 @@ If you open any of his animations you can toggle the Post-Process on/off to see 
 
 # Corrective Bones
 
-There isn't much to cover here. Which corrective bones you add to your character depends on your character. For most characters it will suffice to reproduce the setup Manny has 1:1, especially if you are not overly familiar with this process.
+There isn't much to cover here. Which corrective bones you add will depend on your character. For most characters it will suffice to reproduce the setup Manny has 1:1, especially if you are not overly familiar with this process.
 
 However you choose to do it, add corrective bones that can manipulate the surface surrounding the joint, in a way that resolves poor deformation. Definitely look at Manny to see how Epic achieve this so you can understand what the goal is for your own character. You may want to disable his post-process when you're moving the corrective joints around.
 
