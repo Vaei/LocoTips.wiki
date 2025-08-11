@@ -39,6 +39,12 @@ However you choose to do it, add corrective bones that can manipulate the surfac
 
 This cartoon character only needs correctives for the upper arm, and would benefit sufficiently from correctives for the wrist.
 
+> [!TIP]
+> In terms of visual fidelity, within reason, more correctives will give you better results
+> <br>However adding unnecessary bones is ill-advised, and means your weights are distributed between too many bones
+> <br>Cinematic quality characters may want a few extra, otherwise you generally should keep it to the minimum
+> <br>It is also a lot of additional work to weight them all
+
 Here you can see his bind pose:
 
 <img width="265" height="389" alt="image" src="https://github.com/user-attachments/assets/382422ed-3e9d-43e7-8901-72fb585a32a1" />
@@ -88,7 +94,7 @@ _Repeat the process for the remaining bones until you're happy with the results_
 
 ## Animations
 
-Navigate to the folder that contains the poses for UE5 Manny: `[path]/Characters/Mannequin/Rig/Poses/Manny
+Navigate to the folder that contains the poses for UE5 Manny: `[path]/Characters/Mannequin/Rig/Poses/Manny`
 
 You will get a good starting point by reproducing those animations with similar poses, then correcting them. You don't have to reproduce this 1:1, do what works for your own character (only you can determine this).
 
