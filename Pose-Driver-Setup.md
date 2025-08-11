@@ -33,9 +33,7 @@ If you open any of his animations you can toggle the Post-Process on/off to see 
 
 There isn't much to cover here. Which corrective bones you add will depend on your character. For most characters it will suffice to reproduce the setup Manny has 1:1, especially if you are not overly familiar with this process.
 
-However you choose to do it, add corrective bones that can manipulate the surface surrounding the joint, in a way that resolves poor deformation. Definitely look at Manny to see how Epic achieve this so you can understand what the goal is for your own character. You may want to disable his post-process when you're moving the corrective joints around.
-
-This cartoon character only needs correctives for the upper arm, and would benefit sufficiently from correctives for the wrist.
+However you choose to do it, add corrective bones that can manipulate the surface surrounding the joint, in a way that resolves poor deformation. Definitely look at Manny to see how Epic achieve this so you can understand what the goal is for your own character.
 
 > [!NOTE]
 > In terms of visual fidelity, more correctives will give you better results up to a point
@@ -51,7 +49,9 @@ When lifting his arm his shoulder fails to preserve volume, collapsing in on its
 
 <img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/0d0ec2e6-54a9-42c0-87e2-fc108955de10" />
 
-Adding correctives here would allow me to pull the shoulder back up to resolve it's original form. When rotating the arm forward or back it could use an improvement too, so we need 3 corrective bones to resolve the up/fwd/back deformations. I didn't feel the need to add a down corrective for this character, utilizing 3 bones instead of 4.
+Adding correctives here would allow me to pull the shoulder back up to resolve it's original form. When rotating the arm forward or back it could use an improvement too, so we need 3 corrective bones to resolve the up/fwd/back deformations.
+
+At the time of writing I didn't feel the need to add a down corrective for this character, utilizing 3 bones instead of 4, however in hindsight it would have benefited from having all 4.
 
 The wrist would benefit also, so I added these 5 bones in total:
 
@@ -59,7 +59,7 @@ The wrist would benefit also, so I added these 5 bones in total:
 > UE5 Manny has corrective bones under the limb itself instead of the twist bones
 > <br>The post process ABP Control Rig handles the rotation of the corrective bone root bones
 
-<img width="571" height="465" alt="image" src="https://github.com/user-attachments/assets/360aa554-ad81-4917-a5ac-7244acc3028f" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/360aa554-ad81-4917-a5ac-7244acc3028f" />
 
 # Weighting
 
