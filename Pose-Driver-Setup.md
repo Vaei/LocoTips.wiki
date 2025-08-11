@@ -1,8 +1,5 @@
 # <img align="right" width=128, height=128 src="https://github.com/user-attachments/assets/77a83fb4-95a2-4d39-b04e-d76b14cd37b4">
 
-> [!CAUTION]
-> WORK IN PROGRESS
-
 > [!IMPORTANT]
 > Pose Driver is Epic's bone-based version of Corrective Morph Targets
 
@@ -191,10 +188,52 @@ upperarm_l_fwd_twist_in_a
 upperarm_l_fwd_90
 ```
 
-## Control Rig
+# Control Rig
 
+Before we get into Pose Driver we need to setup the Control Rig. This will ensure our corrective root bones as well as our twist bones are correctly and procedurally oriented.
 
+For this simply open `CR_Mannequin_Procedural` and copy it to your own Control Rig.
+
+> [!TIP]
+> You can literally copy/paste the setup from their Control Rig to yours
+
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/a2d50025-68f2-448d-9498-4b0eee386fa5" />
+
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/9635dcf0-3c2b-4cb7-8f01-c209c0bb2516" />
+
+# Post-Process Anim Blueprint
+
+Now create an animation blueprint.
+
+Hook up an `Input Pose` node to the `Output Pose` on the AnimGraph:
+
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/73270d7b-dd72-4ce7-ae9d-a211c305623f" />
+
+Insert a Control Rig node and assign your Control Rig.
+
+Assign your new Anim Blueprint to your Skeletal Mesh:
+
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/bd1b6b5f-c2b4-4eda-b944-05d2566b8b8c" />
+
+Already you should see the twist bones adjust.
+
+# Pose Driver
+
+After your Control Rig node, add a Pose Driver node, and assign a pose to the `Pose Asset` property. Populate the `Pose Targets` from the Pose Asset:
+
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/5eea9dc0-bd14-4a50-b514-088a3371168c" />
+
+Add a `Source Bone` that matches the pose, e.g. `upperarm_l` for `Manny_upperarm_l_pose`. Fill the `Only Drive Bones` with your corrective bones used by this pose. Match the remaining properties to UE5 Manny's Pose Driver node.
+
+Repeat the same for your remaining poses.
 
 # Result
 
-After a mind-numbing and tedious process, we now have some really incredible deformation results. Was it worth it? It was for me. Do this enough times and you can get incredibly fast at it.
+Now you can manipulate the joints in the skeletal mesh editor while toggling the post process on and off. On vs Off:
+
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/6aa0e993-4cce-4225-8583-873c30816eca" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/912f4776-d509-4ac8-8e41-dd8d78a56d90" />
+
+# Conclusion
+
+After a mind-numbing and tedious process, we now have some really incredible improvements to our deformation results. Was it worth it? It was for me. Do this enough times and you can get incredibly fast at it.
