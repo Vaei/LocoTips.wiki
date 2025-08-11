@@ -47,7 +47,9 @@ When lifting his arm his shoulder fails to preserve volume, collapsing in on its
 
 <img width="278" height="186" alt="image" src="https://github.com/user-attachments/assets/0d0ec2e6-54a9-42c0-87e2-fc108955de10" />
 
-So correctives here would allow me to pull the shoulder back up to resolve it's original form. When lowering the arm there is no issue, so I won't add a corrective for that. When rotating the arm forward or back it could use an improvement too, so we need 3 corrective bones to resolve the up/fwd/back deformations. Of course in a lot of cases you don't need a bone for each pose, it depends on which area of the mesh you need to manipulate.
+So correctives here would allow me to pull the shoulder back up to resolve it's original form. When lowering the arm there is no issue, so I won't add a corrective for that. When rotating the arm forward or back it could use an improvement too, so we need 3 corrective bones to resolve the up/fwd/back deformations.
+
+Of course in a lot of cases you don't need a bone for each pose, it depends on which area of the mesh you need to manipulate, in my own case I was able to improve the arm down pose despite not requiring any improvement without a down corrective bone.
 
 The wrist would benefit also, so I added these 5 bones in total:
 
@@ -61,7 +63,7 @@ The wrist would benefit also, so I added these 5 bones in total:
 
 > [!TIP]
 > Your best reference for weighting these is UE5 Manny himself
-> <br>But lets cover the goals and thought process
+> <br>But lets cover the goals and the process
 
 > [!WARNING]
 > You should weight the twist bones before you weight corrective bones
