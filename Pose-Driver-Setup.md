@@ -16,19 +16,21 @@ If you open any of his animations you can toggle the Post-Process on/off to see 
 
 <img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/ac7892cc-f405-4292-b4e3-c496d7b4201b" />
 
-# Pose Driver Setup
+# Readme
 
 > [!IMPORTANT]
 > We will cover how to add Pose Driver setup to your own character for great deformations
 
 > [!WARNING]
 > This is a tedious and mind numbing process that benefits greatly from patience, care, expertise, and at least a vague knowledge of anatomy
-> <br>If you have a technical artist, this task is suitable for them
+> <br>If you have an experienced technical artist, this task is suitable for them
+> <br>Buckle up, the first time is painful, but you will get very fast after you're familiar with the process
 
 > [!TIP]
 > A sane person will have a way to mirror these poses instead of doing them separately for left/right side
+> <br>Keep reading for a UE5-specific mirroring technique
 
-## Corrective Bones
+# Corrective Bones
 
 There isn't much to cover here. Which corrective bones you add to your character depends on your character. For most characters it will suffice to reproduce the setup Manny has 1:1, especially if you are not overly familiar with this process.
 
@@ -60,7 +62,7 @@ The wrist would benefit also, so I added these 5 bones in total:
 
 <img width="571" height="465" alt="image" src="https://github.com/user-attachments/assets/360aa554-ad81-4917-a5ac-7244acc3028f" />
 
-## Weighting
+# Weighting
 
 > [!TIP]
 > Your best reference for weighting these is UE5 Manny himself
@@ -87,14 +89,14 @@ This is what I ended up with:
 
 _Repeat the process for the remaining bones until you're happy with the results_
 
-### Result
+## Result
 
 Here is the wrist in an extreme pose, **without correctives** *then* **with correctives**
 
 <img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/025ee854-e056-4eab-8389-ef0b0032ee91" />
 <img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/fee40509-00cf-49b9-86cc-306ecc4d80b9" />
 
-## Animations
+# Animations
 
 Navigate to the folder that contains the poses for UE5 Manny: `[path]/Characters/Mannequin/Rig/Poses/Manny`
 
@@ -123,3 +125,76 @@ Then repeat for the rest one frame apart, and the same for the wrist, and my tim
 
 > [!NOTE]
 > Manny only has up and down wrist poses, but I have included forward and back for mine as well
+
+# Import
+
+Import your resulting animations into Unreal
+
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/9e1adcad-58d6-4c54-a205-03f93f4dc84b" />
+
+# Mirroring
+
+If your 3D software doesn't achieve a good mirror result you can do this in Unreal. Create a `Mirror Data Table` asset:
+
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/dcad69cc-1228-44f5-8046-b395b1b6af70" />
+
+Make sure it is setup properly for your character.
+
+Add a Level Sequence to your level:
+
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/d9b82090-9fe1-41b3-ae92-aa44993952e7" />
+
+Ensure you match the framerate to your animation framerate:
+
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/f391d2f9-c05f-44a7-a592-7ab1aad08606" />
+
+Drag your skeletal mesh into the level sequence. Then drag your animation onto the timeline. Right click the animation on the timeline and add your Mirror Data Table:
+
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/896b088e-54b6-4b26-b4d3-7feccc5a9768" />
+
+Scale the timeline to fit the animation:
+
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/24efecb4-013b-420e-b63e-799fc886340a" />
+
+Now right click the skeletal mesh in sequencer and "Bake Animation Sequence"
+
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/51a99fe0-8ff0-4e53-be49-823d1db4facd" />
+
+Repeat the process for your remaining animations.
+
+## Pose Assets
+
+Right-click your animation and "Create Pose Asset". Name each pose something meaningful, as per UE5 Manny:
+
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/c4d46285-cb66-4089-96de-072be7ed8f79" />
+
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/3988e3df-0b98-4729-b9af-113b7d7a5d15" />
+
+For the upperarm poses you can copy/paste this into the "Create Pose Asset" window if you matched Manny 1:1:
+
+```
+upperarm_l_back_45
+upperarm_l_out_55
+upperarm_l_out110_twist_in_70
+lowerarm_l_in_35
+base_pose
+upperarm_l_out_85
+upperarm_l_fwd_110
+upperarm_l_in_10
+upperarm_l_out110_twist_out_70
+upperarm_l_out_twist_a
+upperarm_l_fwd_15
+upperarm_l_out_15
+upperarm_l_back_10
+upperarm_l_out_110
+upperarm_l_fwd_twist_in_a
+upperarm_l_fwd_90
+```
+
+## Control Rig
+
+
+
+# Result
+
+After a mind-numbing and tedious process, we now have some really incredible deformation results. Was it worth it? It was for me. Do this enough times and you can get incredibly fast at it.
