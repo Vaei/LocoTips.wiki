@@ -37,6 +37,53 @@ There isn't much to cover here. Which corrective bones you add to your character
 
 However you choose to do it, add corrective bones that can manipulate the surface surrounding the joint, in a way that resolves poor deformation. Definitely look at Manny to see how Epic achieve this so you can understand what the goal is for your own character. You may want to disable his post-process when you're moving the corrective joints around.
 
+This cartoon character only needs correctives for the upper arm, and would benefit sufficiently from correctives for the wrist.
+
+Here you can see his bind pose:
+
+<img width="265" height="389" alt="image" src="https://github.com/user-attachments/assets/382422ed-3e9d-43e7-8901-72fb585a32a1" />
+
+When lifting his arm his shoulder fails to preserve volume, collapsing in on itself:
+
+<img width="278" height="186" alt="image" src="https://github.com/user-attachments/assets/0d0ec2e6-54a9-42c0-87e2-fc108955de10" />
+
+So correctives here would allow me to pull the shoulder back up to resolve it's original form. When lowering the arm there is no issue, so I won't add a corrective for that. When rotating the arm forward or back it could use an improvement too, so we need 3 corrective bones to resolve the up/fwd/back deformations. Of course in a lot of cases you don't need a bone for each pose, it depends on which area of the mesh you need to manipulate.
+
+The wrist would benefit also, so I added these 5 bones in total:
+
+> [!NOTE]
+> UE5 Manny has corrective bones under the limb itself instead of the twist bones
+> <br>The post process ABP Control Rig handles the rotation of the corrective bone root bones
+
+<img width="571" height="465" alt="image" src="https://github.com/user-attachments/assets/360aa554-ad81-4917-a5ac-7244acc3028f" />
+
+## Weighting
+
+> [!TIP]
+> Your best reference for weighting these is UE5 Manny himself
+> <br>But lets cover the goals and thought process
+
+> [!WARNING]
+> You should weight the twist bones before you weight corrective bones
+
+I move the bone into a position where it starts to lose volume, and then I translate the corrective bone. Now I'm ready to paint the weight, and I can watch the corrective bone correct the form as I paint:
+
+<img width="498" height="303" alt="image" src="https://github.com/user-attachments/assets/b2cad289-854f-48ac-8ce9-1ce22e5c3de7" />
+
+![maya_2025-08-11_13-07-55](https://github.com/user-attachments/assets/ad275a95-77f5-45b1-b83f-26f01bfacf51)
+
+This is what I ended up with:
+
+![maya_2025-08-11_13-09-29](https://github.com/user-attachments/assets/bcc47a6f-56d6-45b6-aaf1-998245901955)
+
+> [!WARNING]
+> You may think that this model may benefit from clavicle correctives as well
+> <br>There is still volume not being preserved, however if I rotate the clavicle as well it is a non-issue
+> <br>Don't make the mistake of removing weight from the clavicle onto the upper arm corrective bone
+> <br>Nor the mistake of adding unnecessary correctives to the clavicle (they may be necessary for you)
+
+_Repeat the process for the remaining bones until you're happy with the results_
+
 ## Animations
 
 Navigate to the folder that contains the poses for UE5 Manny: `[path]/Characters/Mannequin/Rig/Poses/Manny
