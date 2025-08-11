@@ -47,11 +47,11 @@ This cartoon character only needs correctives for the upper arm, and would benef
 
 Here you can see his bind pose:
 
-<img width="265" height="389" alt="image" src="https://github.com/user-attachments/assets/382422ed-3e9d-43e7-8901-72fb585a32a1" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/382422ed-3e9d-43e7-8901-72fb585a32a1" />
 
 When lifting his arm his shoulder fails to preserve volume, collapsing in on itself:
 
-<img width="278" height="186" alt="image" src="https://github.com/user-attachments/assets/0d0ec2e6-54a9-42c0-87e2-fc108955de10" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/0d0ec2e6-54a9-42c0-87e2-fc108955de10" />
 
 So correctives here would allow me to pull the shoulder back up to resolve it's original form. When lowering the arm there is no issue, so I won't add a corrective for that. When rotating the arm forward or back it could use an improvement too, so we need 3 corrective bones to resolve the up/fwd/back deformations.
 
@@ -76,7 +76,7 @@ The wrist would benefit also, so I added these 5 bones in total:
 
 I move the bone into a position where it starts to lose volume, and then I translate the corrective bone. Now I'm ready to paint the weight, and I can watch the corrective bone correct the form as I paint:
 
-<img width="498" height="303" alt="image" src="https://github.com/user-attachments/assets/b2cad289-854f-48ac-8ce9-1ce22e5c3de7" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/b2cad289-854f-48ac-8ce9-1ce22e5c3de7" />
 
 ![maya_2025-08-11_13-07-55](https://github.com/user-attachments/assets/ad275a95-77f5-45b1-b83f-26f01bfacf51)
 
@@ -91,6 +91,13 @@ This is what I ended up with:
 > <br>Nor the mistake of adding unnecessary correctives to the clavicle (they may be necessary for you)
 
 _Repeat the process for the remaining bones until you're happy with the results_
+
+### Result
+
+Here is the wrist in an extreme pose, **without correctives** *then* **with correctives**
+
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/025ee854-e056-4eab-8389-ef0b0032ee91" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/fee40509-00cf-49b9-86cc-306ecc4d80b9" />
 
 ## Animations
 
