@@ -16,9 +16,6 @@ If you open any of his animations you can toggle the Post-Process on/off to see 
 
 <img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/ac7892cc-f405-4292-b4e3-c496d7b4201b" />
 
-> [!NOTE]
-> Epic also include procedural rotation of the twist bones in their setup which is a separate system
-
 # Pose Driver Setup
 
 > [!IMPORTANT]
@@ -39,13 +36,13 @@ However you choose to do it, add corrective bones that can manipulate the surfac
 
 This cartoon character only needs correctives for the upper arm, and would benefit sufficiently from correctives for the wrist.
 
-> [!TIP]
-> In terms of visual fidelity, within reason, more correctives will give you better results
+> [!NOTE]
+> In terms of visual fidelity, more correctives will give you better results up to a point
 > <br>However adding unnecessary bones is ill-advised, and means your weights are distributed between too many bones
 > <br>Cinematic quality characters may want a few extra, otherwise you generally should keep it to the minimum
 > <br>It is also a lot of additional work to weight them all
 
-Here you can see his bind pose:
+Here you can see my character's bind pose:
 
 <img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/382422ed-3e9d-43e7-8901-72fb585a32a1" />
 
@@ -53,9 +50,7 @@ When lifting his arm his shoulder fails to preserve volume, collapsing in on its
 
 <img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/0d0ec2e6-54a9-42c0-87e2-fc108955de10" />
 
-So correctives here would allow me to pull the shoulder back up to resolve it's original form. When lowering the arm there is no issue, so I won't add a corrective for that. When rotating the arm forward or back it could use an improvement too, so we need 3 corrective bones to resolve the up/fwd/back deformations.
-
-Of course in a lot of cases you don't need a bone for each pose, it depends on which area of the mesh you need to manipulate, in my own case I was able to improve the arm down pose despite not requiring any improvement without a down corrective bone.
+Adding correctives here would allow me to pull the shoulder back up to resolve it's original form. When rotating the arm forward or back it could use an improvement too, so we need 3 corrective bones to resolve the up/fwd/back deformations. I didn't feel the need to add a down corrective for this character, utilizing 3 bones instead of 4.
 
 The wrist would benefit also, so I added these 5 bones in total:
 
@@ -110,6 +105,21 @@ You will get a good starting point by reproducing those animations with similar 
 > <br>If you look at the first pose its at `0.041666r` seconds because the file frame-rate is 24 and `1/24=0.041666r`
 > <br>This means you should create the poses 1 frame apart, without any frames in between, you will get the same result in Unreal
 
-Here is a preview from my own character with the poses being generated in Maya for `calf_l_anim`:
+This is the second pose used for Manny's arm pose - a good example to start from:
 
-<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/a312214a-b803-4a70-b04b-10d9b439329b" />
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/ff02e296-56c0-427a-bd86-6e1087ff6f02" />
+
+So I reproduce the same pose for my character:
+
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/1f1c7450-cb28-4720-aa54-2717ebbcd41b" />
+
+Then I adjust the correctives for the pose to restore the volume to his shoulder:
+
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/2a347d65-4222-4be7-9c97-ff19e7ac21f6" />
+
+Then repeat for the rest one frame apart, and the same for the wrist, and my timeline looks like this:
+
+<img style="height: auto; max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/6643e02a-7ecf-4e7b-a674-57734703fece" />
+
+> [!NOTE]
+> Manny only has up and down wrist poses, but I have included forward and back for mine as well
