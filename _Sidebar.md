@@ -18,7 +18,7 @@
 * [SimpleLocomotion Plugin](https://github.com/Vaei/LocoTips/wiki/Simple-Locomotion)
 
 # Bonus Reading
-* [~~Pose Driver Setup~~](https://github.com/Vaei/LocoTips/wiki/Pose-Driver-Setup)
+* [Pose Driver Setup](https://github.com/Vaei/LocoTips/wiki/Pose-Driver-Setup)
 
 # Movement Systems
 * [Sweep For Wall](https://github.com/Vaei/LocoTips/wiki/Sweep-For-Wall)
