@@ -21,7 +21,7 @@ This occurs in `ACharacter::FaceRotation()`
 > [!TIP]
 > Melee Games
 
-If you set `bUseControllerRotationYaw=false` on your `ACharacter` and `bUseControllerDesiredRotation=true` on your `UCharacterMovementComponent`, then you will get strafe rotation that smoothly interpolates towards the control rotation (camera) based on `RotationRate.Yaw`.
+If you set `bUseControllerDesiredRotation=true` on your `UCharacterMovementComponent`, then you will get strafe rotation that smoothly interpolates towards the control rotation (camera) based on `RotationRate.Yaw`.
 
 This occurs in `UCharacterMovementComponent::PhysicsRotation()`
 
@@ -30,7 +30,7 @@ This occurs in `UCharacterMovementComponent::PhysicsRotation()`
 > [!TIP]
 > Adventure, Platformer, etc. Games
 
-If you set `bUseControllerRotationYaw=false` on your `ACharacter` and `bUseControllerDesiredRotation=false` on your `UCharacterMovementComponent`, and `bOrientRotationToMovement=true` on your `UCharacterMovementComponent`, then you will get rotation that orients towards the Acceleration (input) direction when you move.
+If you set `bOrientRotationToMovement=true` on your `UCharacterMovementComponent`, then you will get rotation that orients towards the Acceleration (input) direction when you move.
 
 This occurs in `UCharacterMovementComponent::PhysicsRotation()`
 
