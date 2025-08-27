@@ -39,7 +39,9 @@ This occurs in `UCharacterMovementComponent::PhysicsRotation()`
 
 ## Miscellaneous
 
-Some games extend this further. Orient to Movement often adds an option `bOrientToLastInputDirection` so that you continue to rotate while stationary. BOTW/Mario 3D games restrain the acceleration into an arc creating circular movement.
+Some games extend this further. Orient to Movement often adds an option `bOrientToLastInputDirection` so that you continue to rotate while stationary; you can take this implementation [from my TurnInPlace repo](https://github.com/Vaei/TurnInPlace).
+
+BOTW/Mario 3D games restrain the acceleration into an arc creating circular movement.
 
 And of course, plenty of games allow toggling between these modes such as BOTW switching to a strafe when holding ZL or aiming a bow.
 
