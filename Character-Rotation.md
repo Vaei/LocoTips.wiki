@@ -47,7 +47,7 @@ And of course, plenty of games allow toggling between these modes such as BOTW s
 
 > [!WARNING]
 > Unreal does not handle switching from Orient to Movement into Strafing
-> <br>To accomplish this, handle the change via a dedicated function and interpolate the rotation over `x` seconds
+> <br>To remove the snapping, handle the change via a dedicated function and interpolate the rotation over `x` seconds
 
 > [!NOTE]
 > `bUseControllerRotationYaw` overrides `bUseControllerDesiredRotation` and `bOrientRotationToMovement`
