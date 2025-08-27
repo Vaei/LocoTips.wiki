@@ -21,5 +21,6 @@
 * [Pose Driver Setup](https://github.com/Vaei/LocoTips/wiki/Pose-Driver-Setup)
 
 # Movement Systems
+* [Character Rotation](https://github.com/Vaei/LocoTips/wiki/Character-Rotation)
 * [Sweep For Wall](https://github.com/Vaei/LocoTips/wiki/Sweep-For-Wall)
 * [Sweep For Ledge](https://github.com/Vaei/LocoTips/wiki/Sweep-For-Ledge)
