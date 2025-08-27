@@ -44,6 +44,11 @@ And of course, plenty of games allow toggling between these modes such as BOTW s
 > Unreal does not handle switching from Orient to Movement into Strafing
 > <br>To accomplish this, handle the change via a dedicated function and interpolate the rotation over `x` seconds
 
+> [!NOTE]
+> `bUseControllerRotationYaw` overrides `bUseControllerDesiredRotation` and `bOrientRotationToMovement`
+> <br>`bOrientRotationToMovement` overrides `bUseControllerDesiredRotation`
+> <br>Instead of toggling these, make a function that sets the rotation type you want, which handles setting these properties appropriately
+
 # Setting Actor Rotation
 
 > [!CAUTION]
