@@ -37,6 +37,8 @@ Enabling this option is always the first thing I do.
 
 Sometimes you might not mind losing Fast Path and updating in the BP VM. If you have complex logic that rarely runs, you might be willing to sacrifice Fast Path in those rare moments to simplify your work.
 
+Historically animation updated on the game thread so Fast Path was very important. Because it now updates mostly on worker threads if you follow this implementation, it likely has far less consequence. However dedicated servers often have poor threading and tend to update animation on the game thread, so if you have a reason that your dedicated server needs an accurate representation of the character and is updating animation, this is likely where you will pay this cost.
+
 ## Accessing Threaded Properties
 
 ### C++
