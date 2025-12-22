@@ -13,9 +13,9 @@ If you want to skip to the implementation - [Click here](https://github.com/Vaei
 
 Worker Threads update asynchronously away from the Game Thread. This means that they are the best bang for buck in terms of performance.
 
-This is also what Fast Path is. Its the same thing. If you are on the "Fast Path" then you are updating on a Worker Thread.
+## Fast Path
 
-### Fast Path
+Fast Path means that there is no BP VM overhead because we're not calculating anything in BP.
 
 The way Fast Path is presented to the developer is abysmal. Do you see this lightning icon?
 
@@ -35,9 +35,7 @@ Enabling this option is always the first thing I do.
 
 ### Forfeiting Fast Path
 
-Sometimes you might not mind losing Fast Path and updating on the Game Thread. If you have complex logic that rarely runs, you might be willing to sacrifice Fast Path and update on the Game Thread in those rare moments to simplify your work.
-
-So long as non-Fast Path nodes are not in the pose update chain, then they will all update on Worker Threads. If any node in the chain is not Fast Path, they will all update on the Game Thread.
+Sometimes you might not mind losing Fast Path and updating in the BP VM. If you have complex logic that rarely runs, you might be willing to sacrifice Fast Path in those rare moments to simplify your work.
 
 ## Accessing Threaded Properties
 
