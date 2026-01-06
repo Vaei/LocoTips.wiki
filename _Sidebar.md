@@ -1,5 +1,5 @@
 # Required Reading
-* [Inertialization](https://github.com/Vaei/LocoTips/wiki/Inertialization)
+* [Inertialization & Dead Blending](https://github.com/Vaei/LocoTips/wiki/Inertialization-&-Dead-Blending)
 * [Structuring: Fast Path, Worker Threads, Performance](https://github.com/Vaei/LocoTips/wiki/Structuring:-Fast-Path,-Worker-Threads,-Performance)
 * [Accessing the Main Instance](https://github.com/Vaei/LocoTips/wiki/Accessing-the-Main-Instance)
 
