@@ -9,6 +9,14 @@ Epic did agree via UDN/EPS their checks were inappropriate in an entirely cosmet
 
 Duplicate the node, remove the checks - change to ensure if you want - but primarily, add reinitialization pathing for when NaNs occur which are the primary source of checks.
 
+## BUT WAIT
+
+Even if you remove all the checks, there are function calls that *also* have checks.
+
+Here is a screenshot from my own node where I fix the non-apparent checks, for your reference:
+
+<img width="1161" height="761" alt="image" src="https://github.com/user-attachments/assets/6bb6542f-3920-4ebb-98da-615e1f311219" />
+
 ## Reinitialization Path
 
 This is how I implement reinitialization in my custom node:
@@ -58,11 +66,3 @@ void FAnimNode_FootPlacement_Loco::ResetRuntimeData()
 	bRuntimeDataNeedsReset = false;
 }
 ```
-
-## BUT WAIT
-
-Even if you remove all the checks, there are function calls that *also* have checks.
-
-Here is a screenshot from my own node where I fix the non-apparent checks, for your reference:
-
-<img width="1161" height="761" alt="image" src="https://github.com/user-attachments/assets/6bb6542f-3920-4ebb-98da-615e1f311219" />
