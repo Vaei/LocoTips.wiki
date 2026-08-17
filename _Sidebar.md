@@ -6,6 +6,7 @@
 # Terrible Practices
 * [Anim Layers](https://github.com/Vaei/LocoTips/wiki/Anim-Layers)
 * [Anim Notifies](https://github.com/Vaei/LocoTips/wiki/Anim-Notifies)
+* [Foot Placement Node](https://github.com/Vaei/LocoTips/wiki/Foot-Placement-Node)
 
 # Great Practices
 * [Anim Data Assets](https://github.com/Vaei/LocoTips/wiki/Anim-Data-Assets)
