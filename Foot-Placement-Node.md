@@ -9,7 +9,7 @@ Epic did agree via UDN/EPS their checks were inappropriate in an entirely cosmet
 
 Duplicate the node, remove the checks - change to ensure if you want - but primarily, add reinitialization pathing for when NaNs occur which are the primary source of checks.
 
-## BUT WAIT
+## But Wait!
 
 Even if you remove all the checks, there are function calls that *also* have checks.
 
