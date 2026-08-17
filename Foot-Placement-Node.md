@@ -57,27 +57,6 @@ void FAnimNode_FootPlacement_Loco::ResetRuntimeData()
 	bIsFirstUpdate = true;
 	bRuntimeDataNeedsReset = false;
 }
-
-bool FAnimNode_FootPlacement_Loco::WantsToPlant(
-	const Loco::FootPlacement::FEvaluationContext& Context,
-	const Loco::FootPlacement::FLegRuntimeData::FInputPoseData& LegInputPose) const
-{
-#if ENABLE_LOCO_FOOTPLACEMENT_DEBUG
-	if (!CVarAnimNodeFootPlacementLocoEnableLock.GetValueOnAnyThread())
-	{
-		return false;
-	}
-#endif
-
-	if ((PlantSettings.LockType == ELocoFootPlacementLockType::Unlocked) || FMath::IsNearlyZero(LegInputPose.LockAlpha))
-	{
-		return false;
-	}
-
-	const bool bPassesPlantDistanceCheck = LegInputPose.DistanceToPlant < PlantSettings.DistanceToGround;
-	const bool bPassesSpeedCheck = LegInputPose.Speed < PlantSettings.SpeedThreshold;
-	return bPassesPlantDistanceCheck && bPassesSpeedCheck;
-}
 ```
 
 ## BUT WAIT
